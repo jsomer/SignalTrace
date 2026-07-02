@@ -1,0 +1,24 @@
+{
+  "id": "open-regulator-feedback",
+  "name": "Open regulator feedback resistor",
+  "circuitRef": "open-control-board",
+  "modifications": [
+    {
+      "componentRef": "R9",
+      "fault": "open",
+      "effect": { "net": "+3V3", "expectedVoltage": 0.05 }
+    }
+  ],
+  "observableEffects": [
+    {
+      "measurementPoint": "TP_3V3",
+      "net": "+3V3",
+      "probeLocation": "U3 VOUT",
+      "expected": { "type": "dcVoltage", "value": 0.05, "units": "V" }
+    }
+  ],
+  "diagnosticHints": [
+    "Measure +3V3 at U3 output — expect collapsed rail",
+    "Check feedback divider resistors R9/R10 on U3 FB net"
+  ]
+}

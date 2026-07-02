@@ -1,0 +1,479 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B100000100000000000001 /* SignalTraceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000001 /* SignalTraceApp.swift */; };
+		B100000100000000000002 /* NotificationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000002 /* NotificationNames.swift */; };
+		B100000100000000000003 /* MeasurementType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000003 /* MeasurementType.swift */; };
+		B100000100000000000004 /* FailureCaseStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000004 /* FailureCaseStatus.swift */; };
+		B100000100000000000005 /* STProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000005 /* STProject.swift */; };
+		B100000100000000000006 /* STFailureCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000006 /* STFailureCase.swift */; };
+		B100000100000000000007 /* STMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000007 /* STMeasurement.swift */; };
+		B100000100000000000008 /* STUnusualEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000008 /* STUnusualEvent.swift */; };
+		B100000100000000000009 /* AIAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000009 /* AIAssistant.swift */; };
+		B100000100000000000010 /* CaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000010 /* CaptureService.swift */; };
+		B100000100000000000011 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000011 /* ContentView.swift */; };
+		B100000100000000000012 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000012 /* ProjectListView.swift */; };
+		B100000100000000000013 /* ProjectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000013 /* ProjectDetailView.swift */; };
+		B100000100000000000014 /* FailureCaseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000014 /* FailureCaseDetailView.swift */; };
+		B100000100000000000015 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000015 /* TimelineView.swift */; };
+		B100000100000000000016 /* CaptureSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000016 /* CaptureSheet.swift */; };
+		B100000100000000000017 /* MeasurementEntrySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000017 /* MeasurementEntrySheet.swift */; };
+		B100000100000000000018 /* ProjectFormSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000018 /* ProjectFormSheet.swift */; };
+		B100000100000000000019 /* FailureCaseFormSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000019 /* FailureCaseFormSheet.swift */; };
+		B100000100000000000020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F100000100000000000020 /* Assets.xcassets */; };
+		B100000100000000000021 /* NetDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000021 /* NetDomain.swift */; };
+		B100000100000000000022 /* STBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000022 /* STBoard.swift */; };
+		B100000100000000000023 /* STComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000023 /* STComponent.swift */; };
+		B100000100000000000024 /* STNet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000024 /* STNet.swift */; };
+		B100000100000000000025 /* STNetNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000025 /* STNetNode.swift */; };
+		B100000100000000000026 /* STMeasurementPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000026 /* STMeasurementPoint.swift */; };
+		B100000100000000000027 /* KiCadNetlistParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000027 /* KiCadNetlistParser.swift */; };
+		B100000100000000000028 /* ReferenceBoardPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000028 /* ReferenceBoardPaths.swift */; };
+		B100000100000000000029 /* PowerDomainClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000029 /* PowerDomainClassifier.swift */; };
+		B100000100000000000030 /* BoardImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000030 /* BoardImportService.swift */; };
+		B100000100000000000031 /* BoardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000031 /* BoardDetailView.swift */; };
+		B100000100000000000032 /* ImportNetlistSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000032 /* ImportNetlistSheet.swift */; };
+		B100000100000000000033 /* CircuitModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000033 /* CircuitModels.swift */; };
+		B100000100000000000034 /* SimulatorPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000034 /* SimulatorPaths.swift */; };
+		B100000100000000000035 /* CircuitExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000035 /* CircuitExporter.swift */; };
+		B100000100000000000036 /* FaultLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000036 /* FaultLoader.swift */; };
+		B100000100000000000037 /* SimulatorEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000037 /* SimulatorEngine.swift */; };
+		B100000100000000000038 /* BoardSimulationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000038 /* BoardSimulationView.swift */; };
+		B100000100000000000039 /* ModelContainerProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000039 /* ModelContainerProvider.swift */; };
+		B100000100000000000040 /* CurveTraceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000040 /* CurveTraceModels.swift */; };
+		B100000100000000000041 /* CurveTraceGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000041 /* CurveTraceGenerator.swift */; };
+		B100000100000000000042 /* CurveTraceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000042 /* CurveTraceStore.swift */; };
+		B100000100000000000043 /* CurveTracePlotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000043 /* CurveTracePlotView.swift */; };
+		B100000100000000000044 /* StoreSchemaMigrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000044 /* StoreSchemaMigrator.swift */; };
+		B100000100000000000045 /* CurveTraceRefStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000045 /* CurveTraceRefStorage.swift */; };
+		B100000100000000000046 /* CapacitanceValueParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000046 /* CapacitanceValueParser.swift */; };
+		B100000100000000000047 /* CurveTracerProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000047 /* CurveTracerProbe.swift */; };
+		B100000100000000000048 /* ResolutionAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000048 /* ResolutionAction.swift */; };
+		B100000100000000000049 /* ResolutionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000049 /* ResolutionService.swift */; };
+		B100000100000000000050 /* ResolveFailureCaseSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000050 /* ResolveFailureCaseSheet.swift */; };
+		B100000100000000000051 /* ResolutionSummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000100000000000051 /* ResolutionSummaryCard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E100000100000000000001 /* SignalTrace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SignalTrace.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F100000100000000000001 /* SignalTraceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalTraceApp.swift; sourceTree = "<group>"; };
+		F100000100000000000002 /* NotificationNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationNames.swift; sourceTree = "<group>"; };
+		F100000100000000000003 /* MeasurementType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasurementType.swift; sourceTree = "<group>"; };
+		F100000100000000000004 /* FailureCaseStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureCaseStatus.swift; sourceTree = "<group>"; };
+		F100000100000000000005 /* STProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STProject.swift; sourceTree = "<group>"; };
+		F100000100000000000006 /* STFailureCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STFailureCase.swift; sourceTree = "<group>"; };
+		F100000100000000000007 /* STMeasurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STMeasurement.swift; sourceTree = "<group>"; };
+		F100000100000000000008 /* STUnusualEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STUnusualEvent.swift; sourceTree = "<group>"; };
+		F100000100000000000009 /* AIAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAssistant.swift; sourceTree = "<group>"; };
+		F100000100000000000010 /* CaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureService.swift; sourceTree = "<group>"; };
+		F100000100000000000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F100000100000000000012 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		F100000100000000000013 /* ProjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDetailView.swift; sourceTree = "<group>"; };
+		F100000100000000000014 /* FailureCaseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureCaseDetailView.swift; sourceTree = "<group>"; };
+		F100000100000000000015 /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
+		F100000100000000000016 /* CaptureSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureSheet.swift; sourceTree = "<group>"; };
+		F100000100000000000017 /* MeasurementEntrySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasurementEntrySheet.swift; sourceTree = "<group>"; };
+		F100000100000000000018 /* ProjectFormSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectFormSheet.swift; sourceTree = "<group>"; };
+		F100000100000000000019 /* FailureCaseFormSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureCaseFormSheet.swift; sourceTree = "<group>"; };
+		F100000100000000000020 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F100000100000000000021 /* NetDomain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetDomain.swift; sourceTree = "<group>"; };
+		F100000100000000000022 /* STBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STBoard.swift; sourceTree = "<group>"; };
+		F100000100000000000023 /* STComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STComponent.swift; sourceTree = "<group>"; };
+		F100000100000000000024 /* STNet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STNet.swift; sourceTree = "<group>"; };
+		F100000100000000000025 /* STNetNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STNetNode.swift; sourceTree = "<group>"; };
+		F100000100000000000026 /* STMeasurementPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = STMeasurementPoint.swift; sourceTree = "<group>"; };
+		F100000100000000000027 /* KiCadNetlistParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KiCadNetlistParser.swift; sourceTree = "<group>"; };
+		F100000100000000000028 /* ReferenceBoardPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceBoardPaths.swift; sourceTree = "<group>"; };
+		F100000100000000000029 /* PowerDomainClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerDomainClassifier.swift; sourceTree = "<group>"; };
+		F100000100000000000030 /* BoardImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardImportService.swift; sourceTree = "<group>"; };
+		F100000100000000000031 /* BoardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardDetailView.swift; sourceTree = "<group>"; };
+		F100000100000000000032 /* ImportNetlistSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportNetlistSheet.swift; sourceTree = "<group>"; };
+		F100000100000000000033 /* CircuitModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircuitModels.swift; sourceTree = "<group>"; };
+		F100000100000000000034 /* SimulatorPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorPaths.swift; sourceTree = "<group>"; };
+		F100000100000000000035 /* CircuitExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircuitExporter.swift; sourceTree = "<group>"; };
+		F100000100000000000036 /* FaultLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaultLoader.swift; sourceTree = "<group>"; };
+		F100000100000000000037 /* SimulatorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorEngine.swift; sourceTree = "<group>"; };
+		F100000100000000000038 /* BoardSimulationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardSimulationView.swift; sourceTree = "<group>"; };
+		F100000100000000000039 /* ModelContainerProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelContainerProvider.swift; sourceTree = "<group>"; };
+		F100000100000000000040 /* CurveTraceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurveTraceModels.swift; sourceTree = "<group>"; };
+		F100000100000000000041 /* CurveTraceGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurveTraceGenerator.swift; sourceTree = "<group>"; };
+		F100000100000000000042 /* CurveTraceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurveTraceStore.swift; sourceTree = "<group>"; };
+		F100000100000000000043 /* CurveTracePlotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurveTracePlotView.swift; sourceTree = "<group>"; };
+		F100000100000000000044 /* StoreSchemaMigrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreSchemaMigrator.swift; sourceTree = "<group>"; };
+		F100000100000000000045 /* CurveTraceRefStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurveTraceRefStorage.swift; sourceTree = "<group>"; };
+		F100000100000000000046 /* CapacitanceValueParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapacitanceValueParser.swift; sourceTree = "<group>"; };
+		F100000100000000000047 /* CurveTracerProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurveTracerProbe.swift; sourceTree = "<group>"; };
+		F100000100000000000048 /* ResolutionAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResolutionAction.swift; sourceTree = "<group>"; };
+		F100000100000000000049 /* ResolutionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResolutionService.swift; sourceTree = "<group>"; };
+		F100000100000000000050 /* ResolveFailureCaseSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResolveFailureCaseSheet.swift; sourceTree = "<group>"; };
+		F100000100000000000051 /* ResolutionSummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResolutionSummaryCard.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C100000100000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G100000100000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G100000100000000000002 /* SignalTrace */,
+				G100000100000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G100000100000000000002 /* SignalTrace */ = {
+			isa = PBXGroup;
+			children = (
+				F100000100000000000001 /* SignalTraceApp.swift */,
+				G100000100000000000004 /* Extensions */,
+				G100000100000000000005 /* Models */,
+				G100000100000000000006 /* Services */,
+				G100000100000000000007 /* Views */,
+				F100000100000000000020 /* Assets.xcassets */,
+			);
+			path = SignalTrace;
+			sourceTree = "<group>";
+		};
+		G100000100000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E100000100000000000001 /* SignalTrace.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G100000100000000000004 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F100000100000000000002 /* NotificationNames.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		G100000100000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F100000100000000000003 /* MeasurementType.swift */,
+				F100000100000000000004 /* FailureCaseStatus.swift */,
+				F100000100000000000048 /* ResolutionAction.swift */,
+				F100000100000000000021 /* NetDomain.swift */,
+				F100000100000000000005 /* STProject.swift */,
+				F100000100000000000006 /* STFailureCase.swift */,
+				F100000100000000000007 /* STMeasurement.swift */,
+				F100000100000000000008 /* STUnusualEvent.swift */,
+				F100000100000000000022 /* STBoard.swift */,
+				F100000100000000000023 /* STComponent.swift */,
+				F100000100000000000024 /* STNet.swift */,
+				F100000100000000000025 /* STNetNode.swift */,
+				F100000100000000000026 /* STMeasurementPoint.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G100000100000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				G100000100000000000008 /* Import */,
+				G100000100000000000009 /* Simulator */,
+				F100000100000000000009 /* AIAssistant.swift */,
+				F100000100000000000010 /* CaptureService.swift */,
+				F100000100000000000049 /* ResolutionService.swift */,
+				F100000100000000000042 /* CurveTraceStore.swift */,
+				F100000100000000000045 /* CurveTraceRefStorage.swift */,
+				F100000100000000000044 /* StoreSchemaMigrator.swift */,
+				F100000100000000000039 /* ModelContainerProvider.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G100000100000000000009 /* Simulator */ = {
+			isa = PBXGroup;
+			children = (
+				F100000100000000000033 /* CircuitModels.swift */,
+				F100000100000000000034 /* SimulatorPaths.swift */,
+				F100000100000000000035 /* CircuitExporter.swift */,
+				F100000100000000000036 /* FaultLoader.swift */,
+				F100000100000000000037 /* SimulatorEngine.swift */,
+				F100000100000000000040 /* CurveTraceModels.swift */,
+				F100000100000000000041 /* CurveTraceGenerator.swift */,
+				F100000100000000000046 /* CapacitanceValueParser.swift */,
+				F100000100000000000047 /* CurveTracerProbe.swift */,
+			);
+			path = Simulator;
+			sourceTree = "<group>";
+		};
+		G100000100000000000008 /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				F100000100000000000027 /* KiCadNetlistParser.swift */,
+				F100000100000000000028 /* ReferenceBoardPaths.swift */,
+				F100000100000000000029 /* PowerDomainClassifier.swift */,
+				F100000100000000000030 /* BoardImportService.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		G100000100000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F100000100000000000011 /* ContentView.swift */,
+				F100000100000000000012 /* ProjectListView.swift */,
+				F100000100000000000013 /* ProjectDetailView.swift */,
+				F100000100000000000014 /* FailureCaseDetailView.swift */,
+				F100000100000000000015 /* TimelineView.swift */,
+				F100000100000000000016 /* CaptureSheet.swift */,
+				F100000100000000000017 /* MeasurementEntrySheet.swift */,
+				F100000100000000000018 /* ProjectFormSheet.swift */,
+				F100000100000000000019 /* FailureCaseFormSheet.swift */,
+				F100000100000000000031 /* BoardDetailView.swift */,
+				F100000100000000000032 /* ImportNetlistSheet.swift */,
+				F100000100000000000038 /* BoardSimulationView.swift */,
+				F100000100000000000043 /* CurveTracePlotView.swift */,
+				F100000100000000000050 /* ResolveFailureCaseSheet.swift */,
+				F100000100000000000051 /* ResolutionSummaryCard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T100000100000000000001 /* SignalTrace */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L100000100000000000003 /* Build configuration list for PBXNativeTarget "SignalTrace" */;
+			buildPhases = (
+				S100000100000000000001 /* Sources */,
+				C100000100000000000001 /* Frameworks */,
+				R100000100000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SignalTrace;
+			productName = SignalTrace;
+			productReference = E100000100000000000001 /* SignalTrace.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P100000100000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = L100000100000000000001 /* Build configuration list for PBXProject "SignalTrace" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G100000100000000000001;
+			productRefGroup = G100000100000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T100000100000000000001 /* SignalTrace */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R100000100000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100000100000000000020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S100000100000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100000100000000000001 /* SignalTraceApp.swift in Sources */,
+				B100000100000000000002 /* NotificationNames.swift in Sources */,
+				B100000100000000000003 /* MeasurementType.swift in Sources */,
+				B100000100000000000004 /* FailureCaseStatus.swift in Sources */,
+				B100000100000000000005 /* STProject.swift in Sources */,
+				B100000100000000000006 /* STFailureCase.swift in Sources */,
+				B100000100000000000007 /* STMeasurement.swift in Sources */,
+				B100000100000000000008 /* STUnusualEvent.swift in Sources */,
+				B100000100000000000009 /* AIAssistant.swift in Sources */,
+				B100000100000000000010 /* CaptureService.swift in Sources */,
+				B100000100000000000011 /* ContentView.swift in Sources */,
+				B100000100000000000012 /* ProjectListView.swift in Sources */,
+				B100000100000000000013 /* ProjectDetailView.swift in Sources */,
+				B100000100000000000014 /* FailureCaseDetailView.swift in Sources */,
+				B100000100000000000015 /* TimelineView.swift in Sources */,
+				B100000100000000000016 /* CaptureSheet.swift in Sources */,
+				B100000100000000000017 /* MeasurementEntrySheet.swift in Sources */,
+				B100000100000000000018 /* ProjectFormSheet.swift in Sources */,
+				B100000100000000000019 /* FailureCaseFormSheet.swift in Sources */,
+				B100000100000000000021 /* NetDomain.swift in Sources */,
+				B100000100000000000022 /* STBoard.swift in Sources */,
+				B100000100000000000023 /* STComponent.swift in Sources */,
+				B100000100000000000024 /* STNet.swift in Sources */,
+				B100000100000000000025 /* STNetNode.swift in Sources */,
+				B100000100000000000026 /* STMeasurementPoint.swift in Sources */,
+				B100000100000000000027 /* KiCadNetlistParser.swift in Sources */,
+				B100000100000000000028 /* ReferenceBoardPaths.swift in Sources */,
+				B100000100000000000029 /* PowerDomainClassifier.swift in Sources */,
+				B100000100000000000030 /* BoardImportService.swift in Sources */,
+				B100000100000000000031 /* BoardDetailView.swift in Sources */,
+				B100000100000000000032 /* ImportNetlistSheet.swift in Sources */,
+				B100000100000000000033 /* CircuitModels.swift in Sources */,
+				B100000100000000000034 /* SimulatorPaths.swift in Sources */,
+				B100000100000000000035 /* CircuitExporter.swift in Sources */,
+				B100000100000000000036 /* FaultLoader.swift in Sources */,
+				B100000100000000000037 /* SimulatorEngine.swift in Sources */,
+				B100000100000000000038 /* BoardSimulationView.swift in Sources */,
+				B100000100000000000039 /* ModelContainerProvider.swift in Sources */,
+				B100000100000000000040 /* CurveTraceModels.swift in Sources */,
+				B100000100000000000041 /* CurveTraceGenerator.swift in Sources */,
+				B100000100000000000042 /* CurveTraceStore.swift in Sources */,
+				B100000100000000000043 /* CurveTracePlotView.swift in Sources */,
+				B100000100000000000044 /* StoreSchemaMigrator.swift in Sources */,
+				B100000100000000000045 /* CurveTraceRefStorage.swift in Sources */,
+				B100000100000000000046 /* CapacitanceValueParser.swift in Sources */,
+				B100000100000000000047 /* CurveTracerProbe.swift in Sources */,
+				B100000100000000000048 /* ResolutionAction.swift in Sources */,
+				B100000100000000000049 /* ResolutionService.swift in Sources */,
+				B100000100000000000050 /* ResolveFailureCaseSheet.swift in Sources */,
+				B100000100000000000051 /* ResolutionSummaryCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		X100000100000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		X100000100000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		X100000100000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SignalTrace;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.signaltrace.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		X100000100000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SignalTrace;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.signaltrace.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L100000100000000000001 /* Build configuration list for PBXProject "SignalTrace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X100000100000000000001 /* Debug */,
+				X100000100000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L100000100000000000003 /* Build configuration list for PBXNativeTarget "SignalTrace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X100000100000000000003 /* Debug */,
+				X100000100000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P100000100000000000001 /* Project object */;
+}

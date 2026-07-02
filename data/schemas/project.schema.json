@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://signaltrace.dev/schemas/project.json",
+  "title": "Project",
+  "type": "object",
+  "required": ["id", "name", "manufacturer", "product", "boardNumber", "createdAt"],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "name": { "type": "string" },
+    "manufacturer": { "type": "string" },
+    "product": { "type": "string" },
+    "boardNumber": { "type": "string" },
+    "revision": { "type": "string" },
+    "notes": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "updatedAt": { "type": "string", "format": "date-time" }
+  }
+}

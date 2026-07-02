@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://signaltrace.dev/schemas/measurement.json",
+  "title": "Measurement",
+  "type": "object",
+  "required": ["id", "failureCaseRef", "timestamp", "type", "value"],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "failureCaseRef": { "type": "string", "format": "uuid" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "userName": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": ["dcVoltage", "acVoltage", "resistance", "continuity", "frequency", "logic", "waveform", "curveTrace", "heat"]
+    },
+    "value": { "type": "string" },
+    "units": { "type": "string" },
+    "curveTraceRef": { "type": "string" },
+    "conditions": { "type": "string" },
+    "probeLocation": { "type": "string" },
+    "isUnusual": { "type": "boolean" },
+    "notes": { "type": "string" }
+  }
+}

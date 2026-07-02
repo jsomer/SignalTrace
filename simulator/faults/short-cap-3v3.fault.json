@@ -1,0 +1,59 @@
+{
+  "id": "short-cap-3v3",
+  "name": "Shorted capacitor on 3V3",
+  "circuitRef": "open-control-board",
+  "modifications": [
+    {
+      "componentRef": "C14",
+      "fault": "short",
+      "effect": { "net": "+3V3", "expectedVoltage": 0.1 }
+    }
+  ],
+  "observableEffects": [
+    {
+      "measurementPoint": "TP_3V3",
+      "net": "+3V3",
+      "probeLocation": "+3V3",
+      "expected": { "type": "dcVoltage", "value": 0.1, "units": "V" }
+    },
+    {
+      "measurementPoint": "C14",
+      "net": "+3V3",
+      "probeLocation": "C14 (+3V3)",
+      "expected": { "type": "resistance", "value": 0.5, "units": "Ω" }
+    }
+  ],
+  "curveEffects": [
+    {
+      "probeLocation": "+3V3",
+      "componentRef": null,
+      "net": "+3V3",
+      "signature": "inCircuitRailShort",
+      "currentRange": "medium",
+      "description": "In-circuit +3V3 rail — vertical short signature (60 Hz)"
+    },
+    {
+      "probeLocation": "C14 (+3V3)",
+      "componentRef": "C14",
+      "net": "+3V3",
+      "signature": "hardShort",
+      "currentRange": "medium",
+      "description": "Shorted output capacitor C14 — hard vertical trace"
+    },
+    {
+      "probeLocation": "C14 (good reference)",
+      "componentRef": "C14",
+      "net": "+3V3",
+      "signature": "capacitor",
+      "currentRange": "medium",
+      "capacitanceUF": 220,
+      "description": "Good bulk output cap reference — 220 µF @ 60 Hz (thin/tall ellipse)"
+    }
+  ],
+  "diagnosticHints": [
+    "Check +3V3 rail — expect near-zero voltage",
+    "Inspect decoupling cap C14 between +3V3 and GND",
+    "Curve trace on +3V3 or C14 should show a vertical short signature",
+    "Compare against the good-capacitor reference trace"
+  ]
+}

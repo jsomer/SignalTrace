@@ -1,0 +1,24 @@
+{
+  "id": "shorted-output-transistor",
+  "name": "Shorted output transistor",
+  "circuitRef": "open-control-board",
+  "modifications": [
+    {
+      "componentRef": "Q10",
+      "fault": "short",
+      "effect": { "net": "Net-(Q10-D)", "expectedVoltage": 0.0 }
+    }
+  ],
+  "observableEffects": [
+    {
+      "measurementPoint": "TP_Q10_D",
+      "net": "Net-(Q10-D)",
+      "probeLocation": "Q10 drain",
+      "expected": { "type": "dcVoltage", "value": 0.0, "units": "V" }
+    }
+  ],
+  "diagnosticHints": [
+    "Q10 drain net pulled to ground when D-S shorted",
+    "Check output drive circuit around Q10 and R59"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "intermittent-connector",
+  "name": "Intermittent connector",
+  "circuitRef": "open-control-board",
+  "modifications": [
+    {
+      "componentRef": "J2",
+      "fault": "intermittent",
+      "effect": { "signalNet": "QWIIC_SDA", "expectedVoltage": 0.0 }
+    }
+  ],
+  "observableEffects": [
+    {
+      "measurementPoint": "TP_QWIIC_SDA",
+      "net": "QWIIC_SDA",
+      "probeLocation": "J2 pin 3",
+      "expected": { "type": "dcVoltage", "value": 0.0, "units": "V" }
+    }
+  ],
+  "diagnosticHints": [
+    "Intermittent QWIIC connector J2 — SDA may float when contact is poor",
+    "Wiggle connector and re-measure J2 pin 3 (QWIIC_SDA)"
+  ]
+}

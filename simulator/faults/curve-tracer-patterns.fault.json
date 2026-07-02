@@ -1,0 +1,67 @@
+{
+  "id": "curve-tracer-patterns",
+  "name": "ESP Project 119 — Classic patterns (6.2 Vrms)",
+  "circuitRef": "open-control-board",
+  "modifications": [],
+  "observableEffects": [],
+  "curveEffects": [
+    {
+      "probeLocation": "Open Circuit",
+      "signature": "open",
+      "currentRange": "medium",
+      "description": "Open — horizontal line at zero current"
+    },
+    {
+      "probeLocation": "Short Circuit",
+      "signature": "hardShort",
+      "currentRange": "medium",
+      "description": "Short — vertical line at zero voltage"
+    },
+    {
+      "probeLocation": "Resistor",
+      "signature": "resistor",
+      "currentRange": "medium",
+      "description": "Resistor — diagonal I = V/R through origin"
+    },
+    {
+      "probeLocation": "Capacitor",
+      "signature": "capacitor",
+      "currentRange": "medium",
+      "capacitanceUF": 0.1,
+      "description": "Capacitor — horizontal ellipse, I = ωCV @ 60 Hz"
+    },
+    {
+      "probeLocation": "Diode",
+      "signature": "diode",
+      "currentRange": "medium",
+      "description": "Diode — sharp L: horizontal off-state, vertical down at Vf"
+    },
+    {
+      "probeLocation": "Base-Emitter Junction",
+      "signature": "semiconductorBreakdown",
+      "currentRange": "medium",
+      "breakdownVoltage": 6.5,
+      "description": "BE junction — Z pattern: reverse breakdown up at −6.5 V, forward down at Vf"
+    },
+    {
+      "probeLocation": "Zener Diode",
+      "signature": "semiconductorBreakdown",
+      "currentRange": "medium",
+      "breakdownVoltage": 5.1,
+      "description": "Zener — Z pattern with breakdown knee closer to center (−5.1 V)"
+    },
+    {
+      "probeLocation": "Base-Emitter Junction (Degraded)",
+      "signature": "semiconductorFailed",
+      "currentRange": "medium",
+      "breakdownVoltage": 6.5,
+      "rollOff": 0.72,
+      "description": "Degraded BE — rounded Z, soft roll-off on horizontal legs"
+    }
+  ],
+  "diagnosticHints": [
+    "Reference: Elliott Sound Products Project 119 curve tracer patterns",
+    "Probe: 6.2 Vrms (≈8.8 V peak) @ 60 Hz",
+    "Semiconductor forward conduction = vertical DOWN; reverse breakdown = vertical UP"
+  ]
+}

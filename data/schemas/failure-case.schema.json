@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://signaltrace.dev/schemas/failure-case.json",
+  "title": "FailureCase",
+  "type": "object",
+  "required": ["id", "symptom", "status", "createdAt"],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "projectRef": { "type": "string", "format": "uuid" },
+    "boardRef": { "type": "string", "format": "uuid" },
+    "symptom": { "type": "string" },
+    "suspectedMode": { "type": "string" },
+    "operatingCondition": { "type": "string" },
+    "history": { "type": "string" },
+    "status": { "type": "string", "enum": ["open", "resolved", "abandoned"] },
+    "resolutionComponent": { "type": "string" },
+    "resolutionAction": { "type": "string" },
+    "resolutionNotes": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "updatedAt": { "type": "string", "format": "date-time" }
+  }
+}

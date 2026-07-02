@@ -1,0 +1,45 @@
+{
+  "id": "semiconductor-reference",
+  "name": "Semiconductor curve reference",
+  "circuitRef": "open-control-board",
+  "modifications": [],
+  "observableEffects": [],
+  "curveEffects": [
+    {
+      "probeLocation": "Diode",
+      "componentRef": "D1",
+      "signature": "diode",
+      "currentRange": "medium",
+      "description": "Diode — sharp L (ESP Project 119)"
+    },
+    {
+      "probeLocation": "Base-Emitter Junction",
+      "componentRef": "D1",
+      "signature": "semiconductorBreakdown",
+      "currentRange": "medium",
+      "breakdownVoltage": 6.5,
+      "description": "BE junction — Z with reverse breakdown at −6.5 V"
+    },
+    {
+      "probeLocation": "Zener Diode",
+      "componentRef": "D1",
+      "signature": "semiconductorBreakdown",
+      "currentRange": "medium",
+      "breakdownVoltage": 5.1,
+      "description": "Zener — Z with breakdown closer to center"
+    },
+    {
+      "probeLocation": "Base-Emitter Junction (Degraded)",
+      "componentRef": "D1",
+      "signature": "semiconductorFailed",
+      "currentRange": "medium",
+      "breakdownVoltage": 6.5,
+      "rollOff": 0.72,
+      "description": "Degraded BE — rounded Z with soft knees"
+    }
+  ],
+  "diagnosticHints": [
+    "Compare sharp L (diode) vs Z (BE/Zener) vs rounded Z (degraded)",
+    "Forward knee ≈ 0.65 V; BE breakdown ≈ 6.5 V; Zener ≈ 5.1 V"
+  ]
+}

@@ -1,0 +1,7614 @@
+{
+  "components" : [
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U1-SS{slash}TR)",
+        "2" : "GND"
+      },
+      "ref" : "C1",
+      "type" : "capacitor",
+      "value" : "6.8 nF, 50V"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "VIN"
+      },
+      "ref" : "C2",
+      "type" : "capacitor",
+      "value" : "10 μF, 25 V, X7R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN2",
+        "2" : "AIN1"
+      },
+      "ref" : "C3",
+      "type" : "capacitor",
+      "value" : "51 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "GND"
+      },
+      "ref" : "C4",
+      "type" : "capacitor",
+      "value" : "22 uF, 10V, X7T"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U3-SS{slash}TR)",
+        "2" : "GND"
+      },
+      "ref" : "C5",
+      "type" : "capacitor",
+      "value" : "6.8 nF, 50V"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+5V"
+      },
+      "ref" : "C6",
+      "type" : "capacitor",
+      "value" : "10 μF, 25 V, X7R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN1",
+        "2" : "GND"
+      },
+      "ref" : "C7",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C8",
+      "type" : "capacitor",
+      "value" : "22 uF, 10V, X7T"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U4-XIN)",
+        "2" : "GND"
+      },
+      "ref" : "C9",
+      "type" : "capacitor",
+      "value" : "12 pF"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U4-XOUT)",
+        "2" : "GND"
+      },
+      "ref" : "C10",
+      "type" : "capacitor",
+      "value" : "12 pF"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U4-VREG_VOUT)",
+        "2" : "GND"
+      },
+      "ref" : "C11",
+      "type" : "capacitor",
+      "value" : "1 uF, >6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U4-VREG_VOUT)",
+        "2" : "GND"
+      },
+      "ref" : "C12",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U4-VREG_VOUT)",
+        "2" : "GND"
+      },
+      "ref" : "C13",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C14",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C15",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C16",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C17",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C18",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C19",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C20",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C21",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C22",
+      "type" : "capacitor",
+      "value" : "1 uF, >6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C23",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C24",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C25",
+      "type" : "capacitor",
+      "value" : "1 uF, >6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "AIN2"
+      },
+      "ref" : "C26",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C27",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "REFN0",
+        "2" : "REFP0"
+      },
+      "ref" : "C28",
+      "type" : "capacitor",
+      "value" : "51 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "REFP0",
+        "2" : "GND"
+      },
+      "ref" : "C29",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C",
+      "pins" : {
+        "1" : "GND",
+        "2" : "ESP32_EN"
+      },
+      "ref" : "C30",
+      "type" : "capacitor",
+      "value" : "1 uF, >6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C31",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3"
+      },
+      "ref" : "C32",
+      "type" : "capacitor",
+      "value" : "22 uF, 6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "Net-(J16-D+)"
+      },
+      "ref" : "C33",
+      "type" : "capacitor",
+      "value" : "NC"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(J16-D-)",
+        "2" : "GND"
+      },
+      "ref" : "C34",
+      "type" : "capacitor",
+      "value" : "NC"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "REFN0"
+      },
+      "ref" : "C35",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN10",
+        "2" : "AIN9"
+      },
+      "ref" : "C36",
+      "type" : "capacitor",
+      "value" : "51 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN9",
+        "2" : "GND"
+      },
+      "ref" : "C37",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "AIN10"
+      },
+      "ref" : "C38",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN7_REFN1",
+        "2" : "AIN6_REFP1"
+      },
+      "ref" : "C39",
+      "type" : "capacitor",
+      "value" : "C_Small"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN6_REFP1",
+        "2" : "GND"
+      },
+      "ref" : "C40",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "AIN7_REFN1"
+      },
+      "ref" : "C41",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN5",
+        "2" : "AIN4"
+      },
+      "ref" : "C42",
+      "type" : "capacitor",
+      "value" : "C_Small"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "AIN4",
+        "2" : "GND"
+      },
+      "ref" : "C43",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "AIN5"
+      },
+      "ref" : "C44",
+      "type" : "capacitor",
+      "value" : "5.1 nF, C0G"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C45",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+5VA",
+        "2" : "GND"
+      },
+      "ref" : "C46",
+      "type" : "capacitor",
+      "value" : "330 nF"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U6-REFOUT)",
+        "2" : "Net-(U6-REFCOM)"
+      },
+      "ref" : "C47",
+      "type" : "capacitor",
+      "value" : "1 uF, >6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "Net-(U11-BP)",
+        "2" : "GND"
+      },
+      "ref" : "C48",
+      "type" : "capacitor",
+      "value" : "6.8 nF, 50V"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "GND"
+      },
+      "ref" : "C49",
+      "type" : "capacitor",
+      "value" : "22 uF, 10V, X7T"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C50",
+      "type" : "capacitor",
+      "value" : "22 uF, 10V, X7T"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "GND"
+      },
+      "ref" : "C51",
+      "type" : "capacitor",
+      "value" : "1 uF, >6.3V, X5R"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "GND"
+      },
+      "ref" : "C52",
+      "type" : "capacitor",
+      "value" : "47 uF"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+5V"
+      },
+      "ref" : "C53",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "C_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+5V"
+      },
+      "ref" : "C54",
+      "type" : "capacitor",
+      "value" : "100 nF, >10V, X6S"
+    },
+    {
+      "partType" : "Conn_01x06_Pin",
+      "pins" : {
+        "1" : "Net-(CN1-Pin_1)",
+        "2" : "Net-(CN1-Pin_2)",
+        "3" : "Net-(CN1-Pin_3)",
+        "4" : "GND",
+        "5" : "Net-(CN1-Pin_5)",
+        "6" : "CN1_UART_VCC"
+      },
+      "ref" : "CN1",
+      "type" : "capacitor",
+      "value" : "LCC Port"
+    },
+    {
+      "partType" : "Conn_01x06_Pin",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "CN2_FA10",
+        "3" : "CN2_FA9",
+        "4" : "CN2_FA8",
+        "5" : "CN2_FA7",
+        "6" : "GND"
+      },
+      "ref" : "CN2",
+      "type" : "capacitor",
+      "value" : "Conn_01x06_Pin"
+    },
+    {
+      "partType" : "Conn_01x02_Pin",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "GND"
+      },
+      "ref" : "CN3",
+      "type" : "capacitor",
+      "value" : "12V Separate Supply"
+    },
+    {
+      "partType" : "Conn_02x05_Odd_Even",
+      "pins" : {
+        "1" : "GND",
+        "10" : "C_SHIELD_1",
+        "2" : "CIN4",
+        "3" : "C_SHIELD_2",
+        "4" : "CIN3",
+        "5" : "GND",
+        "6" : "C_SHIELD_2",
+        "7" : "C_SHIELD_1",
+        "8" : "CIN2",
+        "9" : "CIN1"
+      },
+      "ref" : "CN4",
+      "type" : "capacitor",
+      "value" : "Conn_02x05_Counter_Clockwise"
+    },
+    {
+      "partType" : "Conn_01x03_Pin",
+      "pins" : {
+        "1" : "AIN1_COND",
+        "2" : "AIN2_COND",
+        "3" : "REF_IN"
+      },
+      "ref" : "CN5",
+      "type" : "capacitor",
+      "value" : "NTC Brew Boiler"
+    },
+    {
+      "partType" : "Conn_01x03_Pin",
+      "pins" : {
+        "1" : "AIN9_COND",
+        "2" : "AIN10_COND",
+        "3" : "REF_IN"
+      },
+      "ref" : "CN6",
+      "type" : "capacitor",
+      "value" : "NTC Service Boiler"
+    },
+    {
+      "partType" : "Conn_01x06_Pin",
+      "pins" : {
+        "1" : "+5VA",
+        "2" : "AIN4_COND",
+        "3" : "AIN5_COND",
+        "4" : "AIN6_REFP1_COND",
+        "5" : "AIN7_REFN1_COND",
+        "6" : "GND"
+      },
+      "ref" : "CN7",
+      "type" : "capacitor",
+      "value" : "Conn_01x06_Pin"
+    },
+    {
+      "partType" : "Conn_01x05_Pin",
+      "pins" : {
+        "1" : "GND",
+        "2" : "VOUT_1",
+        "3" : "VOUT_2",
+        "4" : "VOUT_3",
+        "5" : "VOUT_4"
+      },
+      "ref" : "CN8",
+      "type" : "capacitor",
+      "value" : "Conn_01x05_Pin"
+    },
+    {
+      "partType" : "Conn_3x04",
+      "pins" : {
+        "1" : "VIN",
+        "10" : "GND",
+        "11" : "+5V",
+        "12" : "GND",
+        "2" : "GND",
+        "3" : "CN9_3",
+        "4" : "CN9_4",
+        "5" : "CN9_5",
+        "6" : "CN9_6",
+        "7" : "CN9_7",
+        "8" : "CN9_8",
+        "9" : "+3V3"
+      },
+      "ref" : "CN9",
+      "type" : "capacitor",
+      "value" : "~"
+    },
+    {
+      "partType" : "Conn_01x02_Pin",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "CN10_DRAIN"
+      },
+      "ref" : "CN10",
+      "type" : "capacitor",
+      "value" : "~"
+    },
+    {
+      "partType" : "Conn_01x02_Pin",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "CN11_DRAIN"
+      },
+      "ref" : "CN11",
+      "type" : "capacitor",
+      "value" : "~"
+    },
+    {
+      "partType" : "Conn_01x02_Pin",
+      "pins" : {
+        "1" : "CN12",
+        "2" : "GND"
+      },
+      "ref" : "CN12",
+      "type" : "capacitor",
+      "value" : "~"
+    },
+    {
+      "partType" : "Conn_01x02_Pin",
+      "pins" : {
+        "1" : "CN13",
+        "2" : "GND"
+      },
+      "ref" : "CN13",
+      "type" : "capacitor",
+      "value" : "~"
+    },
+    {
+      "partType" : "Conn_02x06_Odd_Even",
+      "pins" : {
+        "1" : "+3V3",
+        "10" : "CN14_10",
+        "11" : "GND",
+        "12" : "GND",
+        "2" : "+5V",
+        "3" : "CN14_3",
+        "4" : "CN14_4",
+        "5" : "CN14_5",
+        "6" : "CN14_6",
+        "7" : "CN14_7",
+        "8" : "CN14_8",
+        "9" : "CN14_9"
+      },
+      "ref" : "CN14",
+      "type" : "capacitor",
+      "value" : "Conn_02x06_Odd_Even"
+    },
+    {
+      "partType" : "LED",
+      "pins" : {
+        "1" : "Net-(D1-K)",
+        "2" : "Net-(D1-A)"
+      },
+      "ref" : "D1",
+      "type" : "diode",
+      "value" : "KT-0603W"
+    },
+    {
+      "partType" : "LED",
+      "pins" : {
+        "1" : "GND",
+        "2" : "Net-(D2-A)"
+      },
+      "ref" : "D2",
+      "type" : "diode",
+      "value" : "KT-0603W"
+    },
+    {
+      "partType" : "MountingHole",
+      "pins" : {
+
+      },
+      "ref" : "H1",
+      "type" : "component",
+      "value" : "MountingHole"
+    },
+    {
+      "partType" : "MountingHole",
+      "pins" : {
+
+      },
+      "ref" : "H2",
+      "type" : "component",
+      "value" : "MountingHole"
+    },
+    {
+      "partType" : "MountingHole",
+      "pins" : {
+
+      },
+      "ref" : "H3",
+      "type" : "component",
+      "value" : "MountingHole"
+    },
+    {
+      "partType" : "USB_B_Micro",
+      "pins" : {
+        "1" : "RP2040_USB_VBUS",
+        "2" : "\/RP2040_USB_POST_R_DN",
+        "3" : "\/RP2040_USB_POST_R_DP",
+        "4" : "unconnected-(J1-ID-Pad4)",
+        "5" : "GND",
+        "6" : "GND"
+      },
+      "ref" : "J1",
+      "type" : "connector",
+      "value" : "USB_B_Micro"
+    },
+    {
+      "partType" : "BM04B-SRSS-TB(LF)(SN)",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3",
+        "3" : "QWIIC_SDA",
+        "4" : "QWIIC_SCL",
+        "S1" : "GND",
+        "S2" : "GND"
+      },
+      "ref" : "J2",
+      "type" : "connector",
+      "value" : "BM04B-SRSS-TB(LF)(SN)"
+    },
+    {
+      "partType" : "Conn_02x03_Odd_Even",
+      "pins" : {
+        "1" : "ESP32_EN",
+        "2" : "VIN",
+        "3" : "ESP32_U0RXD",
+        "4" : "GND",
+        "5" : "ESP32_U0TXD",
+        "6" : "ESP32_GPIO0"
+      },
+      "ref" : "J3",
+      "type" : "connector",
+      "value" : "Conn_02x03_Odd_Even"
+    },
+    {
+      "partType" : "EyeSPI",
+      "pins" : {
+        "1" : "+3V3",
+        "10" : "EYESPI_SD_CS",
+        "11" : "EYESPI_MEM_CS",
+        "12" : "EYESPI_TS_CS",
+        "13" : "ESP32_QWIIC_SCL",
+        "14" : "ESP32_QWIIC_SDA",
+        "15" : "EYESPI_INT",
+        "16" : "EYESPI_BUSY_TE",
+        "17" : "EYESPI_GPIO1",
+        "18" : "EYESPI_GPIO2",
+        "2" : "EYESPI_BL",
+        "3" : "GND",
+        "4" : "EYESPI_SCK",
+        "5" : "EYESPI_MOSI",
+        "6" : "EYESPI_MISO",
+        "7" : "EYESPI_DC",
+        "8" : "EYESPI_RESET",
+        "9" : "EYESPI_DISP_CS"
+      },
+      "ref" : "J4",
+      "type" : "connector",
+      "value" : "Molex_0525591853"
+    },
+    {
+      "partType" : "Micro_SD_Card_Det_Hirose_DM3AT",
+      "pins" : {
+        "1" : "unconnected-(J5-DAT2-Pad1)",
+        "10" : "GND",
+        "11" : "GND",
+        "2" : "SD_CS",
+        "3" : "INT_SPI_MOSI",
+        "4" : "+3V3",
+        "5" : "INT_SPI_SCLK",
+        "6" : "GND",
+        "7" : "INT_SPI_MISO",
+        "8" : "unconnected-(J5-DAT1-Pad8)",
+        "9" : "SD_DET"
+      },
+      "ref" : "J5",
+      "type" : "connector",
+      "value" : "Micro_SD_Card_Det_Hirose_DM3AT"
+    },
+    {
+      "partType" : "Conn_02x05_Odd_Even",
+      "pins" : {
+        "1" : "+3V3",
+        "10" : "RP2040_RESETn",
+        "2" : "RP2040_SWD",
+        "3" : "GND",
+        "4" : "RP2040_SWCLK",
+        "5" : "GND",
+        "6" : "unconnected-(J13-Pin_6-Pad6)",
+        "7" : "unconnected-(J13-Pin_7-Pad7)",
+        "8" : "unconnected-(J13-Pin_8-Pad8)",
+        "9" : "GND"
+      },
+      "ref" : "J13",
+      "type" : "connector",
+      "value" : "Conn_02x05_Odd_Even"
+    },
+    {
+      "partType" : "Conn_02x05_Odd_Even",
+      "pins" : {
+        "1" : "+3V3",
+        "10" : "ESP32_EN",
+        "2" : "ESP32_TMS",
+        "3" : "GND",
+        "4" : "ESP32_TCK",
+        "5" : "GND",
+        "6" : "ESP32_TDO",
+        "7" : "unconnected-(J15-Pin_7-Pad7)",
+        "8" : "ESP32_TDI",
+        "9" : "GND"
+      },
+      "ref" : "J15",
+      "type" : "connector",
+      "value" : "Conn_02x05_Odd_Even"
+    },
+    {
+      "partType" : "USB_B_Micro",
+      "pins" : {
+        "1" : "ESP32_USB_VBUS",
+        "2" : "Net-(J16-D-)",
+        "3" : "Net-(J16-D+)",
+        "4" : "unconnected-(J16-ID-Pad4)",
+        "5" : "GND",
+        "6" : "GND"
+      },
+      "ref" : "J16",
+      "type" : "connector",
+      "value" : "USB_B_Micro"
+    },
+    {
+      "partType" : "BM04B-SRSS-TB(LF)(SN)",
+      "pins" : {
+        "1" : "GND",
+        "2" : "+3V3",
+        "3" : "ESP32_QWIIC_SDA",
+        "4" : "ESP32_QWIIC_SCL",
+        "S1" : "GND",
+        "S2" : "GND"
+      },
+      "ref" : "J17",
+      "type" : "connector",
+      "value" : "BM04B-SRSS-TB(LF)(SN)"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "+5VA",
+        "2" : "REF_IN"
+      },
+      "ref" : "JP1",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "+5VA",
+        "2" : "AIN6_REFP1_COND"
+      },
+      "ref" : "JP2",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "GND",
+        "2" : "AIN7_REFN1_COND"
+      },
+      "ref" : "JP3",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "Net-(JP4-C)",
+        "3" : "+5V"
+      },
+      "ref" : "JP4",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "Net-(JP5-C)",
+        "3" : "+5V"
+      },
+      "ref" : "JP5",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "Net-(JP6-C)",
+        "3" : "+5V"
+      },
+      "ref" : "JP6",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "+5VA",
+        "2" : "AIN2_COND"
+      },
+      "ref" : "JP7",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "GND",
+        "2" : "ESP32_JTAG_SELECT",
+        "3" : "+3V3"
+      },
+      "ref" : "JP8",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN1_UART_VCC",
+        "3" : "+5V"
+      },
+      "ref" : "JP9",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "+5VA",
+        "2" : "AIN10_COND"
+      },
+      "ref" : "JP10",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_2_Bridged",
+      "pins" : {
+        "1" : "AIN1_COND",
+        "2" : "AIN0"
+      },
+      "ref" : "JP13",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Bridged"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "CN14_6_3V3",
+        "2" : "SD_DET"
+      },
+      "ref" : "JP15",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "Net-(JP16-C)",
+        "3" : "+5V"
+      },
+      "ref" : "JP16",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_2_Bridged",
+      "pins" : {
+        "1" : "AIN3",
+        "2" : "AIN2_COND"
+      },
+      "ref" : "JP17",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Bridged"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "CN13_LowI",
+        "2" : "CN13",
+        "3" : "CN13_HighI"
+      },
+      "ref" : "JP18",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN12_VCC",
+        "3" : "+5V"
+      },
+      "ref" : "JP19",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_2_Bridged",
+      "pins" : {
+        "1" : "AIN9_COND",
+        "2" : "AIN8"
+      },
+      "ref" : "JP20",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Bridged"
+    },
+    {
+      "partType" : "SolderJumper_2_Bridged",
+      "pins" : {
+        "1" : "AIN11",
+        "2" : "AIN10_COND"
+      },
+      "ref" : "JP21",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Bridged"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "REF_IN",
+        "2" : "AIN10_COND"
+      },
+      "ref" : "JP22",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_2_Open",
+      "pins" : {
+        "1" : "REF_IN",
+        "2" : "AIN2_COND"
+      },
+      "ref" : "JP23",
+      "type" : "connector",
+      "value" : "SolderJumper_2_Open"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN13_VCC",
+        "3" : "+5V"
+      },
+      "ref" : "JP24",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "SolderJumper_3_Bridged12",
+      "pins" : {
+        "1" : "CN12_LowI",
+        "2" : "CN12",
+        "3" : "CN12_HighI"
+      },
+      "ref" : "JP25",
+      "type" : "connector",
+      "value" : "SolderJumper_3_Bridged12"
+    },
+    {
+      "partType" : "NetTie_2",
+      "pins" : {
+        "1" : "GND",
+        "2" : "Net-(NT1-Pad2)"
+      },
+      "ref" : "NT1",
+      "type" : "component",
+      "value" : "NetTie_2"
+    },
+    {
+      "partType" : "BSS215P",
+      "pins" : {
+        "1" : "CN1_3V3_GATE",
+        "2" : "+3V3",
+        "3" : "Net-(CN1-Pin_5)"
+      },
+      "ref" : "Q1",
+      "type" : "transistor",
+      "value" : "DMP21D0UT-7"
+    },
+    {
+      "partType" : "BSS215P",
+      "pins" : {
+        "1" : "CN1_12V_GATE",
+        "2" : "VIN",
+        "3" : "Net-(CN1-Pin_1)"
+      },
+      "ref" : "Q2",
+      "type" : "transistor",
+      "value" : "DMP21D0UT-7"
+    },
+    {
+      "partType" : "Q_PMOS-E_DUAL_Generic_SEP_G1S2G2D2S1D1",
+      "pins" : {
+        "1" : "VOUT_4_GATE",
+        "2" : "Net-(JP6-C)",
+        "3" : "VOUT_3_GATE",
+        "4" : "VOUT_3",
+        "5" : "Net-(JP16-C)",
+        "6" : "VOUT_4"
+      },
+      "ref" : "Q3",
+      "type" : "transistor",
+      "value" : "Q_PMOS-E_DUAL_Generic_SEP_S1G1D2S2G2D1"
+    },
+    {
+      "partType" : "DMN63D8LDW",
+      "pins" : {
+        "1" : "RCLK_3V3",
+        "2" : "+3V3",
+        "3" : "SRCK_5V",
+        "4" : "SRCK_3V3",
+        "5" : "+3V3",
+        "6" : "RCLK_5V"
+      },
+      "ref" : "Q4",
+      "type" : "transistor",
+      "value" : "DMN63D8LDW"
+    },
+    {
+      "partType" : "Q_PMOS-E_DUAL_Generic_SEP_G1S2G2D2S1D1",
+      "pins" : {
+        "1" : "VOUT_2_GATE",
+        "2" : "Net-(JP4-C)",
+        "3" : "VOUT_1_GATE",
+        "4" : "VOUT_1",
+        "5" : "Net-(JP5-C)",
+        "6" : "VOUT_2"
+      },
+      "ref" : "Q5",
+      "type" : "transistor",
+      "value" : "Q_PMOS-E_DUAL_Generic_SEP_S1G1D2S2G2D1"
+    },
+    {
+      "partType" : "DMN63D8LDW",
+      "pins" : {
+        "1" : "SER_IN_3V3",
+        "2" : "+3V3",
+        "6" : "SER_IN_5V"
+      },
+      "ref" : "Q6",
+      "type" : "transistor",
+      "value" : "DMN63D8LDW"
+    },
+    {
+      "partType" : "DMN63D8LDW",
+      "pins" : {
+        "1" : "GND",
+        "2" : "ESP32_BOOTSEL_RP2040",
+        "3" : "RP2040_RESETn",
+        "4" : "GND",
+        "5" : "ESP32_DISABLE_RP2040",
+        "6" : "RP2040_BOOTSEL"
+      },
+      "ref" : "Q7",
+      "type" : "transistor",
+      "value" : "DMN63D8LDW"
+    },
+    {
+      "partType" : "BSS215P",
+      "pins" : {
+        "1" : "Net-(Q8-G)",
+        "2" : "CN12_VCC",
+        "3" : "CN12_HighI"
+      },
+      "ref" : "Q8",
+      "type" : "transistor",
+      "value" : "DMP21D0UT-7"
+    },
+    {
+      "partType" : "ZXMN2B14FH",
+      "pins" : {
+        "1" : "CN12_LowI",
+        "2" : "GND",
+        "3" : "Net-(Q8-G)"
+      },
+      "ref" : "Q9",
+      "type" : "transistor",
+      "value" : "DMG1012T-7"
+    },
+    {
+      "partType" : "ZXMN2B14FH",
+      "pins" : {
+        "1" : "CN13_LowI",
+        "2" : "GND",
+        "3" : "Net-(Q10-D)"
+      },
+      "ref" : "Q10",
+      "type" : "transistor",
+      "value" : "DMG1012T-7"
+    },
+    {
+      "partType" : "DMN63D8LDW",
+      "pins" : {
+        "1" : "CN1_UART_TX",
+        "2" : "+3V3",
+        "3" : "CN1_UART_RX",
+        "4" : "CN1_UART_RX_SHIFT_SEL",
+        "5" : "+3V3",
+        "6" : "CN1_UART_TX_SHIFT_SEL"
+      },
+      "ref" : "Q11",
+      "type" : "transistor",
+      "value" : "DMN63D8LDW"
+    },
+    {
+      "partType" : "DMN63D8LDW",
+      "pins" : {
+        "1" : "CN12_3V3",
+        "2" : "+3V3",
+        "3" : "CN13_LowI",
+        "4" : "CN13_3V3",
+        "5" : "+3V3",
+        "6" : "CN12_LowI"
+      },
+      "ref" : "Q12",
+      "type" : "transistor",
+      "value" : "DMN63D8LDW"
+    },
+    {
+      "partType" : "ZXMN2B14FH",
+      "pins" : {
+        "1" : "Net-(Q13-G)",
+        "2" : "ESP32_USB_VBUS",
+        "3" : "VIN"
+      },
+      "ref" : "Q13",
+      "type" : "transistor",
+      "value" : "DMG1012T-7"
+    },
+    {
+      "partType" : "ZXMN2B14FH",
+      "pins" : {
+        "1" : "Net-(Q14-G)",
+        "2" : "RP2040_USB_VBUS",
+        "3" : "VIN"
+      },
+      "ref" : "Q14",
+      "type" : "transistor",
+      "value" : "DMG1012T-7"
+    },
+    {
+      "partType" : "BSS215P",
+      "pins" : {
+        "1" : "Net-(Q10-D)",
+        "2" : "CN13_VCC",
+        "3" : "CN13_HighI"
+      },
+      "ref" : "Q15",
+      "type" : "transistor",
+      "value" : "DMP21D0UT-7"
+    },
+    {
+      "partType" : "ZXMN2B14FH",
+      "pins" : {
+        "1" : "CN14_10",
+        "2" : "GND",
+        "3" : "Net-(D1-K)"
+      },
+      "ref" : "Q16",
+      "type" : "transistor",
+      "value" : "DMG1012T-7"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN1_3V3_GATE"
+      },
+      "ref" : "R1",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "CN1_12V_GATE",
+        "2" : "VIN"
+      },
+      "ref" : "R2",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "ESP32_USB_VBUS",
+        "2" : "GND"
+      },
+      "ref" : "R3",
+      "type" : "resistor",
+      "value" : "18K7"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "REF_IN",
+        "2" : "Net-(NT1-Pad2)"
+      },
+      "ref" : "R4",
+      "type" : "resistor",
+      "value" : "R_Small"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(CN1-Pin_2)",
+        "2" : "CN1_UART_RX"
+      },
+      "ref" : "R5",
+      "type" : "resistor",
+      "value" : "1K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(CN1-Pin_3)",
+        "2" : "CN1_UART_TX_SHIFT_SEL"
+      },
+      "ref" : "R6",
+      "type" : "resistor",
+      "value" : "1K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "Net-(U1-FB)"
+      },
+      "ref" : "R7",
+      "type" : "resistor",
+      "value" : "71K5"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "Net-(U1-FB)"
+      },
+      "ref" : "R8",
+      "type" : "resistor",
+      "value" : "13K3"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "Net-(U3-FB)"
+      },
+      "ref" : "R9",
+      "type" : "resistor",
+      "value" : "75K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "GND",
+        "2" : "Net-(U3-FB)"
+      },
+      "ref" : "R10",
+      "type" : "resistor",
+      "value" : "24K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "\/RP2040_USB_POST_R_DP",
+        "2" : "RP2040_USB_PRE_R_DP"
+      },
+      "ref" : "R11",
+      "type" : "resistor",
+      "value" : "27R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "\/RP2040_USB_POST_R_DN",
+        "2" : "RP2040_USB_PRE_R_DN"
+      },
+      "ref" : "R12",
+      "type" : "resistor",
+      "value" : "27R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "RP2040_USB_VBUS",
+        "2" : "GND"
+      },
+      "ref" : "R13",
+      "type" : "resistor",
+      "value" : "18K7"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN1_COND",
+        "2" : "AIN1"
+      },
+      "ref" : "R14",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN2",
+        "2" : "AIN2_COND"
+      },
+      "ref" : "R15",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "REF_IN",
+        "2" : "REFP0"
+      },
+      "ref" : "R16",
+      "type" : "resistor",
+      "value" : "4K99 1%"
+    },
+    {
+      "partType" : "R",
+      "pins" : {
+        "1" : "RP2040_BOOTSEL",
+        "2" : "+3V3"
+      },
+      "ref" : "R17",
+      "type" : "resistor",
+      "value" : "4K7"
+    },
+    {
+      "partType" : "R",
+      "pins" : {
+        "1" : "RP2040_RESETn",
+        "2" : "+3V3"
+      },
+      "ref" : "R18",
+      "type" : "resistor",
+      "value" : "4K7"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(JP16-C)",
+        "2" : "VOUT_4_GATE"
+      },
+      "ref" : "R19",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "REFN0",
+        "2" : "Net-(NT1-Pad2)"
+      },
+      "ref" : "R20",
+      "type" : "resistor",
+      "value" : "4K99 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN9_COND",
+        "2" : "AIN9"
+      },
+      "ref" : "R21",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "QWIIC_SCL",
+        "2" : "+3V3"
+      },
+      "ref" : "R22",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "QWIIC_SDA"
+      },
+      "ref" : "R23",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN10",
+        "2" : "AIN10_COND"
+      },
+      "ref" : "R24",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN6_REFP1_COND",
+        "2" : "AIN6_REFP1"
+      },
+      "ref" : "R25",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN7_REFN1",
+        "2" : "AIN7_REFN1_COND"
+      },
+      "ref" : "R26",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN4_COND",
+        "2" : "AIN4"
+      },
+      "ref" : "R27",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(JP4-C)",
+        "2" : "VOUT_1_GATE"
+      },
+      "ref" : "R28",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(JP5-C)",
+        "2" : "VOUT_2_GATE"
+      },
+      "ref" : "R29",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(JP6-C)",
+        "2" : "VOUT_3_GATE"
+      },
+      "ref" : "R30",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "ESP32_GPIO0",
+        "2" : "Net-(D2-A)"
+      },
+      "ref" : "R31",
+      "type" : "resistor",
+      "value" : "120R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(J16-D+)",
+        "2" : "ESP32_USB_PRE_R_DP"
+      },
+      "ref" : "R32",
+      "type" : "resistor",
+      "value" : "0R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(J16-D-)",
+        "2" : "ESP32_USB_PRE_R_DN"
+      },
+      "ref" : "R33",
+      "type" : "resistor",
+      "value" : "0R"
+    },
+    {
+      "partType" : "R",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "ESP32_EN"
+      },
+      "ref" : "R34",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN5",
+        "2" : "AIN5_COND"
+      },
+      "ref" : "R35",
+      "type" : "resistor",
+      "value" : "6K04 1%"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "ESP32_QWIIC_SCL",
+        "2" : "+3V3"
+      },
+      "ref" : "R36",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "ESP32_QWIIC_SDA"
+      },
+      "ref" : "R37",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "RCLK_3V3"
+      },
+      "ref" : "R38",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "RCLK_5V"
+      },
+      "ref" : "R39",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "SRCK_3V3"
+      },
+      "ref" : "R40",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "SRCK_5V"
+      },
+      "ref" : "R41",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "SER_IN_3V3"
+      },
+      "ref" : "R42",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "SER_IN_5V"
+      },
+      "ref" : "R43",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "Net-(D1-A)"
+      },
+      "ref" : "R44",
+      "type" : "resistor",
+      "value" : "120R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(U6-DRDY_N)",
+        "2" : "ADC_DRDY"
+      },
+      "ref" : "R45",
+      "type" : "resistor",
+      "value" : "47R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(U6-DOUT_DRDY_N)",
+        "2" : "INT_SPI_MISO"
+      },
+      "ref" : "R46",
+      "type" : "resistor",
+      "value" : "47R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(U6-SCLK)",
+        "2" : "INT_SPI_SCLK"
+      },
+      "ref" : "R47",
+      "type" : "resistor",
+      "value" : "47R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(U6-DIN)",
+        "2" : "INT_SPI_MOSI"
+      },
+      "ref" : "R48",
+      "type" : "resistor",
+      "value" : "47R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(U6-CS_N)",
+        "2" : "ADC_CS"
+      },
+      "ref" : "R49",
+      "type" : "resistor",
+      "value" : "47R"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(Q10-D)",
+        "2" : "CN13_VCC"
+      },
+      "ref" : "R59",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN12_3V3"
+      },
+      "ref" : "R61",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN1_UART_TX"
+      },
+      "ref" : "R62",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "CN1_UART_VCC",
+        "2" : "CN1_UART_TX_SHIFT_SEL"
+      },
+      "ref" : "R63",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "CN1_UART_VCC",
+        "2" : "CN1_UART_RX"
+      },
+      "ref" : "R64",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN1_UART_RX_SHIFT_SEL"
+      },
+      "ref" : "R65",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "AIN6_REFP1_COND",
+        "2" : "AIN7_REFN1_COND"
+      },
+      "ref" : "R66",
+      "type" : "resistor",
+      "value" : "R_Small"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "+3V3",
+        "2" : "CN13_3V3"
+      },
+      "ref" : "R67",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "CN12_VCC",
+        "2" : "CN12_LowI"
+      },
+      "ref" : "R68",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "CN13_VCC",
+        "2" : "CN13_LowI"
+      },
+      "ref" : "R69",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "R_Small",
+      "pins" : {
+        "1" : "Net-(Q8-G)",
+        "2" : "CN12_VCC"
+      },
+      "ref" : "R70",
+      "type" : "resistor",
+      "value" : "10K"
+    },
+    {
+      "partType" : "SW_Push",
+      "pins" : {
+        "1" : "RP2040_BOOTSEL",
+        "2" : "GND"
+      },
+      "ref" : "SW1",
+      "type" : "component",
+      "value" : "SW_Push"
+    },
+    {
+      "partType" : "SW_Push",
+      "pins" : {
+        "1" : "RP2040_RESETn",
+        "2" : "GND"
+      },
+      "ref" : "SW2",
+      "type" : "component",
+      "value" : "SW_Push"
+    },
+    {
+      "partType" : "SW_Push",
+      "pins" : {
+        "1" : "ESP32_GPIO0",
+        "2" : "GND"
+      },
+      "ref" : "SW3",
+      "type" : "component",
+      "value" : "SW_Push"
+    },
+    {
+      "partType" : "SW_Push",
+      "pins" : {
+        "1" : "ESP32_EN",
+        "2" : "GND"
+      },
+      "ref" : "SW4",
+      "type" : "component",
+      "value" : "SW_Push"
+    },
+    {
+      "partType" : "TPS82130",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "VIN",
+        "3" : "GND",
+        "4" : "+5V",
+        "5" : "+5V",
+        "6" : "Net-(U1-FB)",
+        "7" : "unconnected-(U1-PG-Pad7)",
+        "8" : "Net-(U1-SS{slash}TR)",
+        "9" : "GND"
+      },
+      "ref" : "U1",
+      "type" : "regulator",
+      "value" : "TPS82130"
+    },
+    {
+      "partType" : "AT25SF128A-MHB-T",
+      "pins" : {
+        "1" : "SET_FLSH_CS",
+        "2" : "INT_SPI_MISO",
+        "3" : "GND",
+        "4" : "GND",
+        "5" : "INT_SPI_MOSI",
+        "6" : "INT_SPI_SCLK",
+        "7" : "GND",
+        "8" : "+3V3",
+        "EP" : "GND"
+      },
+      "ref" : "U2",
+      "type" : "ic",
+      "value" : "W25Q16JVUXIQ"
+    },
+    {
+      "partType" : "TPS82130",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "+5V",
+        "3" : "GND",
+        "4" : "+3V3",
+        "5" : "+3V3",
+        "6" : "Net-(U3-FB)",
+        "7" : "unconnected-(U3-PG-Pad7)",
+        "8" : "Net-(U3-SS{slash}TR)",
+        "9" : "GND"
+      },
+      "ref" : "U3",
+      "type" : "regulator",
+      "value" : "TPS82130"
+    },
+    {
+      "partType" : "RP2040",
+      "pins" : {
+        "1" : "+3V3",
+        "10" : "+3V3",
+        "11" : "SRCK_3V3",
+        "12" : "CN9_4",
+        "13" : "CN9_6",
+        "14" : "CN9_8",
+        "15" : "INT_SPI_MISO",
+        "16" : "SET_FLSH_CS",
+        "17" : "INT_SPI_SCLK",
+        "18" : "INT_SPI_MOSI",
+        "19" : "GND",
+        "2" : "ADC_CS",
+        "20" : "Net-(U4-XIN)",
+        "21" : "Net-(U4-XOUT)",
+        "22" : "+3V3",
+        "23" : "Net-(U4-VREG_VOUT)",
+        "24" : "RP2040_SWCLK",
+        "25" : "RP2040_SWD",
+        "26" : "RP2040_RESETn",
+        "27" : "CN1_UART_TX",
+        "28" : "CN1_UART_RX_SHIFT_SEL",
+        "29" : "QWIIC_SDA",
+        "3" : "SD_CS",
+        "30" : "QWIIC_SCL",
+        "31" : "ESP32_RP2040_UART1",
+        "32" : "ESP32_RP2040_UART2",
+        "33" : "+3V3",
+        "34" : "RP2040_SERIAL_BOOT",
+        "35" : "ADC_DRDY",
+        "36" : "CN12_3V3",
+        "37" : "CN13_3V3",
+        "38" : "CN14_3",
+        "39" : "CN14_5",
+        "4" : "CN14_10",
+        "40" : "CN14_7",
+        "41" : "CN14_9",
+        "42" : "+3V3",
+        "43" : "+3V3",
+        "44" : "+3V3",
+        "45" : "Net-(U4-VREG_VOUT)",
+        "46" : "RP2040_USB_PRE_R_DN",
+        "47" : "RP2040_USB_PRE_R_DP",
+        "48" : "+3V3",
+        "49" : "+3V3",
+        "5" : "CN14_8",
+        "50" : "Net-(U4-VREG_VOUT)",
+        "51" : "RP2040_QSPI_SD3",
+        "52" : "RP2040_QSPI_SCK",
+        "53" : "RP2040_QSPI_SD0",
+        "54" : "RP2040_QSPI_SD2",
+        "55" : "RP2040_QSPI_SD1",
+        "56" : "RP2040_BOOTSEL",
+        "57" : "GND",
+        "6" : "CN14_6",
+        "7" : "CN14_4",
+        "8" : "SER_IN_3V3",
+        "9" : "RCLK_3V3"
+      },
+      "ref" : "U4",
+      "type" : "ic",
+      "value" : "RP2040"
+    },
+    {
+      "partType" : "ESP32-S3-WROOM-1",
+      "pins" : {
+        "1" : "GND",
+        "10" : "EYESPI_BUSY_TE",
+        "11" : "ESP32_QWIIC_SDA",
+        "12" : "ESP32_QWIIC_SCL",
+        "13" : "ESP32_USB_PRE_R_DN",
+        "14" : "ESP32_USB_PRE_R_DP",
+        "15" : "ESP32_JTAG_SELECT",
+        "16" : "EYESPI_BL",
+        "17" : "EYESPI_SCK",
+        "18" : "EYESPI_MOSI",
+        "19" : "EYESPI_MISO",
+        "2" : "+3V3",
+        "20" : "EYESPI_DC",
+        "21" : "EYESPI_RESET",
+        "22" : "EYESPI_DISP_CS",
+        "23" : "EYESPI_SD_CS",
+        "24" : "EYESPI_MEM_CS",
+        "25" : "EYESPI_TS_CS",
+        "26" : "EYESPI_INT",
+        "27" : "ESP32_GPIO0",
+        "28" : "unconnected-(U5-SPIIO6{slash}GPIO35{slash}FSPID{slash}SUBSPID-Pad28)",
+        "29" : "unconnected-(U5-SPIIO7{slash}GPIO36{slash}FSPICLK{slash}SUBSPICLK-Pad29)",
+        "3" : "ESP32_EN",
+        "30" : "unconnected-(U5-SPIDQS{slash}GPIO37{slash}FSPIQ{slash}SUBSPIQ-Pad30)",
+        "31" : "RP2040_SERIAL_BOOT",
+        "32" : "ESP32_TCK",
+        "33" : "ESP32_TDO",
+        "34" : "ESP32_TDI",
+        "35" : "ESP32_TMS",
+        "36" : "ESP32_U0RXD",
+        "37" : "ESP32_U0TXD",
+        "38" : "ESP32_RP2040_UART2",
+        "39" : "ESP32_RP2040_UART1",
+        "4" : "CN1_UART_TX",
+        "40" : "GND",
+        "41" : "GND",
+        "5" : "CN1_UART_RX_SHIFT_SEL",
+        "6" : "EYESPI_GPIO1",
+        "7" : "EYESPI_GPIO2",
+        "8" : "ESP32_BOOTSEL_RP2040",
+        "9" : "ESP32_DISABLE_RP2040"
+      },
+      "ref" : "U5",
+      "type" : "ic",
+      "value" : "ESP32-S3-WROOM-1"
+    },
+    {
+      "partType" : "ADS124S08IRHBR",
+      "pins" : {
+        "1" : "GND",
+        "10" : "Net-(U6-DIN)",
+        "11" : "Net-(U6-SCLK)",
+        "12" : "Net-(U6-DOUT_DRDY_N)",
+        "13" : "Net-(U6-DRDY_N)",
+        "14" : "GND",
+        "15" : "GND",
+        "16" : "+3V3",
+        "17" : "unconnected-(U6-CLK-Pad17)",
+        "18" : "+3V3",
+        "19" : "AIN11",
+        "2" : "AIN5",
+        "20" : "AIN10",
+        "21" : "AIN9",
+        "22" : "AIN8",
+        "23" : "Net-(U6-REFOUT)",
+        "24" : "Net-(U6-REFCOM)",
+        "25" : "unconnected-(U6-NC-Pad25)",
+        "26" : "+5VA",
+        "27" : "GND",
+        "28" : "GND",
+        "29" : "REFN0",
+        "3" : "AIN4",
+        "30" : "REFP0",
+        "31" : "AIN7_REFN1",
+        "32" : "AIN6_REFP1",
+        "33" : "unconnected-(U6-PAD-Pad33)",
+        "4" : "AIN3",
+        "5" : "AIN2",
+        "6" : "AIN1",
+        "7" : "AIN0",
+        "8" : "unconnected-(U6-START_SYNC-Pad8)",
+        "9" : "Net-(U6-CS_N)"
+      },
+      "ref" : "U6",
+      "type" : "ic",
+      "value" : "ADS124S08IPBSR"
+    },
+    {
+      "partType" : "LM5050-1",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "GND",
+        "3" : "unconnected-(U7-OFF-Pad3)",
+        "4" : "ESP32_USB_VBUS",
+        "5" : "Net-(Q13-G)",
+        "6" : "VIN"
+      },
+      "ref" : "U7",
+      "type" : "ic",
+      "value" : "LM5050-1"
+    },
+    {
+      "partType" : "LM5050-1",
+      "pins" : {
+        "1" : "VIN",
+        "2" : "GND",
+        "3" : "unconnected-(U8-OFF-Pad3)",
+        "4" : "RP2040_USB_VBUS",
+        "5" : "Net-(Q14-G)",
+        "6" : "VIN"
+      },
+      "ref" : "U8",
+      "type" : "ic",
+      "value" : "LM5050-1"
+    },
+    {
+      "partType" : "AT25SF128A-MHB-T",
+      "pins" : {
+        "1" : "RP2040_BOOTSEL",
+        "2" : "RP2040_QSPI_SD1",
+        "3" : "RP2040_QSPI_SD2",
+        "4" : "GND",
+        "5" : "RP2040_QSPI_SD0",
+        "6" : "RP2040_QSPI_SCK",
+        "7" : "RP2040_QSPI_SD3",
+        "8" : "+3V3",
+        "EP" : "GND"
+      },
+      "ref" : "U9",
+      "type" : "ic",
+      "value" : "W25Q16JVUXIQ"
+    },
+    {
+      "partType" : "FDC1004",
+      "pins" : {
+        "1" : "C_SHIELD_1",
+        "10" : "QWIIC_SDA",
+        "2" : "CIN1",
+        "3" : "CIN2",
+        "4" : "CIN3",
+        "5" : "CIN4",
+        "6" : "C_SHIELD_2",
+        "7" : "GND",
+        "8" : "+3V3",
+        "9" : "QWIIC_SCL"
+      },
+      "ref" : "U10",
+      "type" : "ic",
+      "value" : "FDC1004"
+    },
+    {
+      "partType" : "TC2014-5.0VxCTTR",
+      "pins" : {
+        "1" : "+5V",
+        "2" : "GND",
+        "3" : "+5V",
+        "4" : "Net-(U11-BP)",
+        "5" : "+5VA"
+      },
+      "ref" : "U11",
+      "type" : "regulator",
+      "value" : "TC2014-5.0VxCTTR"
+    },
+    {
+      "partType" : "TPIC6C595DG4",
+      "pins" : {
+        "1" : "+5V",
+        "10" : "RCLK_5V",
+        "11" : "unconnected-(U15-DRAIN4-Pad11)",
+        "12" : "CN9_3",
+        "13" : "CN9_5",
+        "14" : "CN9_7",
+        "15" : "SRCK_5V",
+        "16" : "GND",
+        "2" : "SER_IN_5V",
+        "3" : "CN2_FA10",
+        "4" : "CN2_FA9",
+        "5" : "CN2_FA8",
+        "6" : "CN2_FA7",
+        "7" : "+5V",
+        "8" : "GND",
+        "9" : "Net-(U15-SER_OUT)"
+      },
+      "ref" : "U15",
+      "type" : "ic",
+      "value" : "STPIC6C595TTR"
+    },
+    {
+      "partType" : "TPIC6C595DG4",
+      "pins" : {
+        "1" : "+5V",
+        "10" : "RCLK_5V",
+        "11" : "VOUT_2_GATE",
+        "12" : "VOUT_1_GATE",
+        "13" : "CN1_12V_GATE",
+        "14" : "CN1_3V3_GATE",
+        "15" : "SRCK_5V",
+        "16" : "GND",
+        "2" : "Net-(U15-SER_OUT)",
+        "3" : "VOUT_4_GATE",
+        "4" : "VOUT_3_GATE",
+        "5" : "CN10_DRAIN",
+        "6" : "CN11_DRAIN",
+        "7" : "+5V",
+        "8" : "GND",
+        "9" : "unconnected-(U16-SER_OUT-Pad9)"
+      },
+      "ref" : "U16",
+      "type" : "ic",
+      "value" : "STPIC6C595TTR"
+    },
+    {
+      "partType" : "Crystal_GND24",
+      "pins" : {
+        "1" : "Net-(U4-XOUT)",
+        "2" : "GND",
+        "3" : "Net-(U4-XIN)",
+        "4" : "GND"
+      },
+      "ref" : "Y1",
+      "type" : "component",
+      "value" : "XYDBPCNANF-12MHZ"
+    }
+  ],
+  "id" : "open-control-board",
+  "measurementPoints" : [
+    {
+      "id" : "TP_3V3",
+      "label" : "+3V3 rail",
+      "net" : "+3V3"
+    },
+    {
+      "id" : "TP_5V",
+      "label" : "+5V rail",
+      "net" : "+5V"
+    },
+    {
+      "id" : "TP_5VA",
+      "label" : "+5VA rail",
+      "net" : "+5VA"
+    },
+    {
+      "id" : "TP_CN1_3V3_GATE",
+      "label" : "CN1_3V3_GATE rail",
+      "net" : "CN1_3V3_GATE"
+    },
+    {
+      "id" : "TP_CN1_12V_GATE",
+      "label" : "CN1_12V_GATE rail",
+      "net" : "CN1_12V_GATE"
+    },
+    {
+      "id" : "TP_CN1_UART_VCC",
+      "label" : "CN1_UART_VCC rail",
+      "net" : "CN1_UART_VCC"
+    },
+    {
+      "id" : "TP_CN12",
+      "label" : "CN12 rail",
+      "net" : "CN12"
+    },
+    {
+      "id" : "TP_CN12_3V3",
+      "label" : "CN12_3V3 rail",
+      "net" : "CN12_3V3"
+    },
+    {
+      "id" : "TP_CN12_HighI",
+      "label" : "CN12_HighI rail",
+      "net" : "CN12_HighI"
+    },
+    {
+      "id" : "TP_CN12_VCC",
+      "label" : "CN12_VCC rail",
+      "net" : "CN12_VCC"
+    },
+    {
+      "id" : "TP_CN13",
+      "label" : "CN13 rail",
+      "net" : "CN13"
+    },
+    {
+      "id" : "TP_CN13_3V3",
+      "label" : "CN13_3V3 rail",
+      "net" : "CN13_3V3"
+    },
+    {
+      "id" : "TP_CN13_HighI",
+      "label" : "CN13_HighI rail",
+      "net" : "CN13_HighI"
+    },
+    {
+      "id" : "TP_CN13_VCC",
+      "label" : "CN13_VCC rail",
+      "net" : "CN13_VCC"
+    },
+    {
+      "id" : "TP_CN14_6_3V3",
+      "label" : "CN14_6_3V3 rail",
+      "net" : "CN14_6_3V3"
+    },
+    {
+      "id" : "TP_ESP32_USB_VBUS",
+      "label" : "ESP32_USB_VBUS rail",
+      "net" : "ESP32_USB_VBUS"
+    },
+    {
+      "id" : "TP_Net-(CN1-Pin_5)",
+      "label" : "Net-(CN1-Pin_5) rail",
+      "net" : "Net-(CN1-Pin_5)"
+    },
+    {
+      "id" : "TP_Net-(U4-VREG_VOUT)",
+      "label" : "Net-(U4-VREG_VOUT) rail",
+      "net" : "Net-(U4-VREG_VOUT)"
+    },
+    {
+      "id" : "TP_RCLK_3V3",
+      "label" : "RCLK_3V3 rail",
+      "net" : "RCLK_3V3"
+    },
+    {
+      "id" : "TP_RCLK_5V",
+      "label" : "RCLK_5V rail",
+      "net" : "RCLK_5V"
+    },
+    {
+      "id" : "TP_RP2040_USB_VBUS",
+      "label" : "RP2040_USB_VBUS rail",
+      "net" : "RP2040_USB_VBUS"
+    },
+    {
+      "id" : "TP_SER_IN_3V3",
+      "label" : "SER_IN_3V3 rail",
+      "net" : "SER_IN_3V3"
+    },
+    {
+      "id" : "TP_SER_IN_5V",
+      "label" : "SER_IN_5V rail",
+      "net" : "SER_IN_5V"
+    },
+    {
+      "id" : "TP_SRCK_3V3",
+      "label" : "SRCK_3V3 rail",
+      "net" : "SRCK_3V3"
+    },
+    {
+      "id" : "TP_SRCK_5V",
+      "label" : "SRCK_5V rail",
+      "net" : "SRCK_5V"
+    },
+    {
+      "id" : "TP_VIN",
+      "label" : "VIN rail",
+      "net" : "VIN"
+    },
+    {
+      "id" : "TP_QWIIC_SCL",
+      "label" : "QWIIC_SCL bus line",
+      "net" : "QWIIC_SCL"
+    },
+    {
+      "id" : "TP_QWIIC_SDA",
+      "label" : "QWIIC_SDA bus line",
+      "net" : "QWIIC_SDA"
+    }
+  ],
+  "name" : "open-control-board",
+  "nets" : [
+    {
+      "domain" : "power",
+      "name" : "+3V3",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "C14",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C15",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C16",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C17",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C18",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C19",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C20",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C21",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C22",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C23",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C24",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C25",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C27",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C31",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C32",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C45",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C50",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C52",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C8",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN14",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN9",
+          "pin" : "9",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "J13",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "J15",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "J17",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "J2",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "J4",
+          "pin" : "1",
+          "pinFunction" : "Vcc"
+        },
+        {
+          "componentRef" : "J5",
+          "pin" : "4",
+          "pinFunction" : "VDD"
+        },
+        {
+          "componentRef" : "JP19",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP24",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP8",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP9",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "Q1",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "Q11",
+          "pin" : "2",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "Q11",
+          "pin" : "5",
+          "pinFunction" : "G2"
+        },
+        {
+          "componentRef" : "Q12",
+          "pin" : "2",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "Q12",
+          "pin" : "5",
+          "pinFunction" : "G2"
+        },
+        {
+          "componentRef" : "Q4",
+          "pin" : "2",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "Q4",
+          "pin" : "5",
+          "pinFunction" : "G2"
+        },
+        {
+          "componentRef" : "Q6",
+          "pin" : "2",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "R1",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R17",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R18",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R22",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R23",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R34",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R36",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R37",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R38",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R40",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R42",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R44",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R61",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R62",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R65",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R67",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R9",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "8",
+          "pinFunction" : "VDD"
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "8",
+          "pinFunction" : "VCC"
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "4",
+          "pinFunction" : "VOUT"
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "5",
+          "pinFunction" : "VOUT"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "1",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "10",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "22",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "33",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "42",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "43",
+          "pinFunction" : "ADC_AVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "44",
+          "pinFunction" : "VREG_IN"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "48",
+          "pinFunction" : "USB_VDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "49",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "2",
+          "pinFunction" : "3V3"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "16",
+          "pinFunction" : "DVDD"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "18",
+          "pinFunction" : "RESET_N"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "8",
+          "pinFunction" : "VCC"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "+5V",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "C4",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C49",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C51",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C53",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C54",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C6",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN14",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "CN9",
+          "pin" : "11",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "JP16",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP19",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP24",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP4",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP5",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP6",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP9",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "R39",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R41",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R43",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R7",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "4",
+          "pinFunction" : "VOUT"
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "5",
+          "pinFunction" : "VOUT"
+        },
+        {
+          "componentRef" : "U11",
+          "pin" : "1",
+          "pinFunction" : "VIN"
+        },
+        {
+          "componentRef" : "U11",
+          "pin" : "3",
+          "pinFunction" : "ON\/~{OFF}"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "1",
+          "pinFunction" : "VCC"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "7",
+          "pinFunction" : "~{CLR}"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "1",
+          "pinFunction" : "VCC"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "7",
+          "pinFunction" : "~{CLR}"
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "1",
+          "pinFunction" : "EN"
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "2",
+          "pinFunction" : "VIN"
+        }
+      ],
+      "nominalVoltage" : 5
+    },
+    {
+      "domain" : "power",
+      "name" : "+5VA",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "C46",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN7",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "JP1",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP10",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP2",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP7",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "U11",
+          "pin" : "5",
+          "pinFunction" : "VOUT"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "26",
+          "pinFunction" : "AVDD"
+        }
+      ],
+      "nominalVoltage" : 5
+    },
+    {
+      "domain" : "signal",
+      "name" : "\/RP2040_USB_POST_R_DN",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J1",
+          "pin" : "2",
+          "pinFunction" : "D-"
+        },
+        {
+          "componentRef" : "R12",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "\/RP2040_USB_POST_R_DP",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J1",
+          "pin" : "3",
+          "pinFunction" : "D+"
+        },
+        {
+          "componentRef" : "R11",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ADC_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R49",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "2",
+          "pinFunction" : "GPIO0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ADC_DRDY",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R45",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "35",
+          "pinFunction" : "GPIO23"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN0",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP13",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "7",
+          "pinFunction" : "AIN0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C3",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C7",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R14",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "6",
+          "pinFunction" : "AIN1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN1_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN5",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "JP13",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "R14",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN2",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C26",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C3",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R15",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "5",
+          "pinFunction" : "AIN2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN2_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN5",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "JP17",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP23",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP7",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "R15",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP17",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "4",
+          "pinFunction" : "AIN3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN4",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C42",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C43",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R27",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "3",
+          "pinFunction" : "AIN4"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN4_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN7",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "R27",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN5",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C42",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C44",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R35",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "2",
+          "pinFunction" : "AIN5"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN5_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN7",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "R35",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN6_REFP1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C39",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C40",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R25",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "32",
+          "pinFunction" : "REFP1_AIN6"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN6_REFP1_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN7",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "JP2",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "R25",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R66",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN7_REFN1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C39",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C41",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R26",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "31",
+          "pinFunction" : "REFN1_AIN7"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN7_REFN1_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN7",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "JP3",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "R26",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R66",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN8",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP20",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "22",
+          "pinFunction" : "GPIO0_AIN8"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN9",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C36",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C37",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R21",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "21",
+          "pinFunction" : "GPIO1_AIN9"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN9_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN6",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "JP20",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "R21",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN10",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C36",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C38",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R24",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "20",
+          "pinFunction" : "GPIO2_AIN10"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN10_COND",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN6",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "JP10",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP21",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP22",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "R24",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "AIN11",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP21",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "19",
+          "pinFunction" : "GPIO3_AIN11"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CIN1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN4",
+          "pin" : "9",
+          "pinFunction" : "Pin_9"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "2",
+          "pinFunction" : "CIN1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CIN2",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN4",
+          "pin" : "8",
+          "pinFunction" : "Pin_8"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "3",
+          "pinFunction" : "CIN2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CIN3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN4",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "4",
+          "pinFunction" : "CIN3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CIN4",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN4",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "5",
+          "pinFunction" : "CIN4"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN1_3V3_GATE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q1",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "R1",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "14",
+          "pinFunction" : "DRAIN7"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "CN1_12V_GATE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q2",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "R2",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "13",
+          "pinFunction" : "DRAIN6"
+        }
+      ],
+      "nominalVoltage" : 12
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN1_UART_RX",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q11",
+          "pin" : "3",
+          "pinFunction" : "D2"
+        },
+        {
+          "componentRef" : "R5",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R64",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN1_UART_RX_SHIFT_SEL",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q11",
+          "pin" : "4",
+          "pinFunction" : "S2"
+        },
+        {
+          "componentRef" : "R65",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "28",
+          "pinFunction" : "GPIO17"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "5",
+          "pinFunction" : "GPIO5\/TOUCH5\/ADC1_CH4"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN1_UART_TX",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q11",
+          "pin" : "1",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "R62",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "27",
+          "pinFunction" : "GPIO16"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "4",
+          "pinFunction" : "GPIO4\/TOUCH4\/ADC1_CH3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN1_UART_TX_SHIFT_SEL",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q11",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        },
+        {
+          "componentRef" : "R6",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R63",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN1_UART_VCC",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "CN1",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "JP9",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "R63",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R64",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN2_FA7",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN2",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "6",
+          "pinFunction" : "DRAIN3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN2_FA8",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN2",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "5",
+          "pinFunction" : "DRAIN2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN2_FA9",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN2",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "4",
+          "pinFunction" : "DRAIN1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN2_FA10",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN2",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "3",
+          "pinFunction" : "DRAIN0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN9_3",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN9",
+          "pin" : "3",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "12",
+          "pinFunction" : "DRAIN5"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN9_4",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN9",
+          "pin" : "4",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "12",
+          "pinFunction" : "GPIO9"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN9_5",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN9",
+          "pin" : "5",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "13",
+          "pinFunction" : "DRAIN6"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN9_6",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN9",
+          "pin" : "6",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "13",
+          "pinFunction" : "GPIO10"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN9_7",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN9",
+          "pin" : "7",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "14",
+          "pinFunction" : "DRAIN7"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN9_8",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN9",
+          "pin" : "8",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "14",
+          "pinFunction" : "GPIO11"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN10_DRAIN",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN10",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "5",
+          "pinFunction" : "DRAIN2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN11_DRAIN",
+      "netClass" : "12V_Drains",
+      "nodes" : [
+        {
+          "componentRef" : "CN11",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "6",
+          "pinFunction" : "DRAIN3"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN12",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "CN12",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "JP25",
+          "pin" : "2",
+          "pinFunction" : "C"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN12_3V3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q12",
+          "pin" : "1",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "R61",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "36",
+          "pinFunction" : "GPIO24"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "CN12_HighI",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "JP25",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "Q8",
+          "pin" : "3",
+          "pinFunction" : "D"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN12_LowI",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP25",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "Q12",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        },
+        {
+          "componentRef" : "Q9",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "R68",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN12_VCC",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "JP19",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "Q8",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "R68",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R70",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN13",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "CN13",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "JP18",
+          "pin" : "2",
+          "pinFunction" : "C"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN13_3V3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q12",
+          "pin" : "4",
+          "pinFunction" : "S2"
+        },
+        {
+          "componentRef" : "R67",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "37",
+          "pinFunction" : "GPIO25"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "CN13_HighI",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "JP18",
+          "pin" : "3",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "Q15",
+          "pin" : "3",
+          "pinFunction" : "D"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN13_LowI",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP18",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "Q10",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "Q12",
+          "pin" : "3",
+          "pinFunction" : "D2"
+        },
+        {
+          "componentRef" : "R69",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN13_VCC",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "JP24",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "Q15",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "R59",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R69",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "38",
+          "pinFunction" : "GPIO26_ADC0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_4",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "7",
+          "pinFunction" : "GPIO5"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_5",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "39",
+          "pinFunction" : "GPIO27_ADC1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_6",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "6",
+          "pinFunction" : "GPIO4"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "CN14_6_3V3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP15",
+          "pin" : "1",
+          "pinFunction" : "A"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_7",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "7",
+          "pinFunction" : "Pin_7"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "40",
+          "pinFunction" : "GPIO28_ADC2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_8",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "8",
+          "pinFunction" : "Pin_8"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "5",
+          "pinFunction" : "GPIO3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_9",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "9",
+          "pinFunction" : "Pin_9"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "41",
+          "pinFunction" : "GPIO29_ADC3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "CN14_10",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN14",
+          "pin" : "10",
+          "pinFunction" : "Pin_10"
+        },
+        {
+          "componentRef" : "Q16",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "4",
+          "pinFunction" : "GPIO2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "C_SHIELD_1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN4",
+          "pin" : "10",
+          "pinFunction" : "Pin_10"
+        },
+        {
+          "componentRef" : "CN4",
+          "pin" : "7",
+          "pinFunction" : "Pin_7"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "1",
+          "pinFunction" : "SHLD1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "C_SHIELD_2",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN4",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "CN4",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "6",
+          "pinFunction" : "SHLD2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_BOOTSEL_RP2040",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q7",
+          "pin" : "2",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "8",
+          "pinFunction" : "GPIO15\/U0RTS\/ADC2_CH4\/XTAL_32K_P"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_DISABLE_RP2040",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q7",
+          "pin" : "5",
+          "pinFunction" : "G2"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "9",
+          "pinFunction" : "GPIO16\/U0CTS\/ADC2_CH5\/XTAL_32K_N"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_EN",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C30",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "J15",
+          "pin" : "10",
+          "pinFunction" : "Pin_10"
+        },
+        {
+          "componentRef" : "J3",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "R34",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "SW4",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "3",
+          "pinFunction" : "EN"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_GPIO0",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J3",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "R31",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "SW3",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "27",
+          "pinFunction" : "GPIO0\/BOOT"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_JTAG_SELECT",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "JP8",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "15",
+          "pinFunction" : "GPIO3\/TOUCH3\/ADC1_CH2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_QWIIC_SCL",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J17",
+          "pin" : "4",
+          "pinFunction" : "4"
+        },
+        {
+          "componentRef" : "J4",
+          "pin" : "13",
+          "pinFunction" : "SCL"
+        },
+        {
+          "componentRef" : "R36",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "12",
+          "pinFunction" : "GPIO8\/TOUCH8\/ADC1_CH7\/SUBSPICS1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_QWIIC_SDA",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J17",
+          "pin" : "3",
+          "pinFunction" : "3"
+        },
+        {
+          "componentRef" : "J4",
+          "pin" : "14",
+          "pinFunction" : "SDA"
+        },
+        {
+          "componentRef" : "R37",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "11",
+          "pinFunction" : "GPIO18\/U1RXD\/ADC2_CH7\/CLK_OUT3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_RP2040_UART1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "31",
+          "pinFunction" : "GPIO20"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "39",
+          "pinFunction" : "GPIO1\/TOUCH1\/ADC1_CH0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_RP2040_UART2",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "32",
+          "pinFunction" : "GPIO21"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "38",
+          "pinFunction" : "GPIO2\/TOUCH2\/ADC1_CH1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_TCK",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J15",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "32",
+          "pinFunction" : "MTCK\/GPIO39\/CLK_OUT3\/SUBSPICS1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_TDI",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J15",
+          "pin" : "8",
+          "pinFunction" : "Pin_8"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "34",
+          "pinFunction" : "MTDI\/GPIO41\/CLK_OUT1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_TDO",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J15",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "33",
+          "pinFunction" : "MTDO\/GPIO40\/CLK_OUT2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_TMS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J15",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "35",
+          "pinFunction" : "MTMS\/GPIO42"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_U0RXD",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J3",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "36",
+          "pinFunction" : "U0RXD\/GPIO44\/CLK_OUT2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_U0TXD",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J3",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "37",
+          "pinFunction" : "U0TXD\/GPIO43\/CLK_OUT1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_USB_PRE_R_DN",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R33",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "13",
+          "pinFunction" : "GPIO19\/U1RTS\/ADC2_CH8\/CLK_OUT2\/USB_D-"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "ESP32_USB_PRE_R_DP",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R32",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "14",
+          "pinFunction" : "GPIO20\/U1CTS\/ADC2_CH9\/CLK_OUT1\/USB_D+"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "ESP32_USB_VBUS",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "J16",
+          "pin" : "1",
+          "pinFunction" : "VBUS"
+        },
+        {
+          "componentRef" : "Q13",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "R3",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U7",
+          "pin" : "4",
+          "pinFunction" : "IN"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_BL",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "2",
+          "pinFunction" : "BACKLIGHT"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "16",
+          "pinFunction" : "GPIO46"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_BUSY_TE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "16",
+          "pinFunction" : "BUSY\/TE"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "10",
+          "pinFunction" : "GPIO17\/U1TXD\/ADC2_CH6"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_DC",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "7",
+          "pinFunction" : "DC"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "20",
+          "pinFunction" : "GPIO12\/TOUCH12\/ADC2_CH1\/FSPICLK\/FSPIIO6\/SUBSPICLK"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_DISP_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "9",
+          "pinFunction" : "DISP_CS"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "22",
+          "pinFunction" : "GPIO14\/TOUCH14\/ADC2_CH3\/FSPIWP\/FSPIDQS\/SUBSPIWP"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_GPIO1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "17",
+          "pinFunction" : "GPIO1"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "6",
+          "pinFunction" : "GPIO6\/TOUCH6\/ADC1_CH5"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_GPIO2",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "18",
+          "pinFunction" : "GPIO2"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "7",
+          "pinFunction" : "GPIO7\/TOUCH7\/ADC1_CH6"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_INT",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "15",
+          "pinFunction" : "INT"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "26",
+          "pinFunction" : "GPIO45"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_MEM_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "11",
+          "pinFunction" : "MEM_CS"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "24",
+          "pinFunction" : "GPIO47\/SPICLK_P\/SUBSPICLK_P_DIFF"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_MISO",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "6",
+          "pinFunction" : "MISO"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "19",
+          "pinFunction" : "GPIO11\/TOUCH11\/ADC2_CH0\/FSPID\/FSPIIO5\/SUBSPID"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_MOSI",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "5",
+          "pinFunction" : "MOSI"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "18",
+          "pinFunction" : "GPIO10\/TOUCH10\/ADC1_CH9\/FSPICS0\/FSPIIO4\/SUBSPICS0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_RESET",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "8",
+          "pinFunction" : "RESET"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "21",
+          "pinFunction" : "GPIO13\/TOUCH13\/ADC2_CH2\/FSPIQ\/FSPIIO7\/SUBSPIQ"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_SCK",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "4",
+          "pinFunction" : "SCK"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "17",
+          "pinFunction" : "GPIO9\/TOUCH9\/ADC1_CH8\/FSPIHD\/SUBSPIHD"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_SD_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "10",
+          "pinFunction" : "SD_CS"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "23",
+          "pinFunction" : "GPIO21"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "EYESPI_TS_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J4",
+          "pin" : "12",
+          "pinFunction" : "TS_CS"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "25",
+          "pinFunction" : "GPIO48\/SPICLK_N\/SUBSPICLK_N_DIFF"
+        }
+      ]
+    },
+    {
+      "domain" : "ground",
+      "name" : "GND",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "C1",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C10",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C11",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C12",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C13",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C14",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C15",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C16",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C17",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C18",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C19",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C2",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C20",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C21",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C22",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C23",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C24",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C25",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C26",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C27",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C29",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C30",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C31",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C32",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C33",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C34",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C35",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C37",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C38",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C4",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C40",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C41",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C43",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C44",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C45",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C46",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C48",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C49",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C5",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C50",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C51",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C52",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C53",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C54",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C6",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C7",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C8",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C9",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN1",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "CN12",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "CN13",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "CN14",
+          "pin" : "11",
+          "pinFunction" : "Pin_11"
+        },
+        {
+          "componentRef" : "CN14",
+          "pin" : "12",
+          "pinFunction" : "Pin_12"
+        },
+        {
+          "componentRef" : "CN2",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "CN3",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "CN4",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN4",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "CN7",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        },
+        {
+          "componentRef" : "CN8",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN9",
+          "pin" : "10",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN9",
+          "pin" : "12",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN9",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "D2",
+          "pin" : "1",
+          "pinFunction" : "K"
+        },
+        {
+          "componentRef" : "J1",
+          "pin" : "5",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "J1",
+          "pin" : "6",
+          "pinFunction" : "Shield"
+        },
+        {
+          "componentRef" : "J13",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "J13",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "J13",
+          "pin" : "9",
+          "pinFunction" : "Pin_9"
+        },
+        {
+          "componentRef" : "J15",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "J15",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "J15",
+          "pin" : "9",
+          "pinFunction" : "Pin_9"
+        },
+        {
+          "componentRef" : "J16",
+          "pin" : "5",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "J16",
+          "pin" : "6",
+          "pinFunction" : "Shield"
+        },
+        {
+          "componentRef" : "J17",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "J17",
+          "pin" : "S1",
+          "pinFunction" : "SHIELD"
+        },
+        {
+          "componentRef" : "J17",
+          "pin" : "S2",
+          "pinFunction" : "SHIELD"
+        },
+        {
+          "componentRef" : "J2",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "J2",
+          "pin" : "S1",
+          "pinFunction" : "SHIELD"
+        },
+        {
+          "componentRef" : "J2",
+          "pin" : "S2",
+          "pinFunction" : "SHIELD"
+        },
+        {
+          "componentRef" : "J3",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "J4",
+          "pin" : "3",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "J5",
+          "pin" : "10",
+          "pinFunction" : "DET_A"
+        },
+        {
+          "componentRef" : "J5",
+          "pin" : "11",
+          "pinFunction" : "SHIELD"
+        },
+        {
+          "componentRef" : "J5",
+          "pin" : "6",
+          "pinFunction" : "VSS"
+        },
+        {
+          "componentRef" : "JP3",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP8",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "NT1",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "Q10",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "Q16",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "Q7",
+          "pin" : "1",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "Q7",
+          "pin" : "4",
+          "pinFunction" : "S2"
+        },
+        {
+          "componentRef" : "Q9",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "R10",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R13",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R3",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R8",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "SW1",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "SW2",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "SW3",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "SW4",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "3",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "9",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "7",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U11",
+          "pin" : "2",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "16",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "8",
+          "pinFunction" : "~{G}"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "16",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "8",
+          "pinFunction" : "~{G}"
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "3",
+          "pinFunction" : "~{WP}\/IO2"
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "4",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "7",
+          "pinFunction" : "~{HOLD}\/IO3"
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "EP",
+          "pinFunction" : "9"
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "3",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "9",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "19",
+          "pinFunction" : "TESTEN"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "57",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "1",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "40",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "41",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "1",
+          "pinFunction" : "AINCOM"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "14",
+          "pinFunction" : "DGND"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "15",
+          "pinFunction" : "IOVDD"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "27",
+          "pinFunction" : "AVSS"
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "28",
+          "pinFunction" : "AVSS"
+        },
+        {
+          "componentRef" : "U7",
+          "pin" : "2",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U8",
+          "pin" : "2",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "4",
+          "pinFunction" : "GND"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "EP",
+          "pinFunction" : "9"
+        },
+        {
+          "componentRef" : "Y1",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "Y1",
+          "pin" : "4",
+          "pinFunction" : "4"
+        }
+      ],
+      "nominalVoltage" : 0
+    },
+    {
+      "domain" : "signal",
+      "name" : "INT_SPI_MISO",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "7",
+          "pinFunction" : "DAT0"
+        },
+        {
+          "componentRef" : "R46",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "2",
+          "pinFunction" : "SO\/IO1"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "15",
+          "pinFunction" : "GPIO12"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "INT_SPI_MOSI",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "3",
+          "pinFunction" : "CMD"
+        },
+        {
+          "componentRef" : "R48",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "5",
+          "pinFunction" : "SI\/IO0"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "18",
+          "pinFunction" : "GPIO15"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "INT_SPI_SCLK",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "5",
+          "pinFunction" : "CLK"
+        },
+        {
+          "componentRef" : "R47",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U2",
+          "pin" : "6",
+          "pinFunction" : "SCK"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "17",
+          "pinFunction" : "GPIO14"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(CN1-Pin_1)",
+      "netClass" : "12V",
+      "nodes" : [
+        {
+          "componentRef" : "CN1",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "Q2",
+          "pin" : "3",
+          "pinFunction" : "D"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(CN1-Pin_2)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN1",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "R5",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(CN1-Pin_3)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN1",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "R6",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "Net-(CN1-Pin_5)",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "CN1",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "Q1",
+          "pin" : "3",
+          "pinFunction" : "D"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(D1-A)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "D1",
+          "pin" : "2",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "R44",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(D1-K)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "D1",
+          "pin" : "1",
+          "pinFunction" : "K"
+        },
+        {
+          "componentRef" : "Q16",
+          "pin" : "3",
+          "pinFunction" : "D"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(D2-A)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "D2",
+          "pin" : "2",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "R31",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(J16-D+)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C33",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "J16",
+          "pin" : "3",
+          "pinFunction" : "D+"
+        },
+        {
+          "componentRef" : "R32",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(J16-D-)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C34",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "J16",
+          "pin" : "2",
+          "pinFunction" : "D-"
+        },
+        {
+          "componentRef" : "R33",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(JP4-C)",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "JP4",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "Q5",
+          "pin" : "2",
+          "pinFunction" : "S2"
+        },
+        {
+          "componentRef" : "R28",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(JP5-C)",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "JP5",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "Q5",
+          "pin" : "5",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "R29",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(JP6-C)",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "JP6",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "Q3",
+          "pin" : "2",
+          "pinFunction" : "S2"
+        },
+        {
+          "componentRef" : "R30",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(JP16-C)",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "JP16",
+          "pin" : "2",
+          "pinFunction" : "C"
+        },
+        {
+          "componentRef" : "Q3",
+          "pin" : "5",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "R19",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(NT1-Pad2)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "NT1",
+          "pin" : "2",
+          "pinFunction" : "2"
+        },
+        {
+          "componentRef" : "R20",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R4",
+          "pin" : "2",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(Q8-G)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q8",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "Q9",
+          "pin" : "3",
+          "pinFunction" : "D"
+        },
+        {
+          "componentRef" : "R70",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(Q10-D)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q10",
+          "pin" : "3",
+          "pinFunction" : "D"
+        },
+        {
+          "componentRef" : "Q15",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "R59",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(Q13-G)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q13",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "U7",
+          "pin" : "5",
+          "pinFunction" : "GATE"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(Q14-G)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q14",
+          "pin" : "1",
+          "pinFunction" : "G"
+        },
+        {
+          "componentRef" : "U8",
+          "pin" : "5",
+          "pinFunction" : "GATE"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U1-FB)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R7",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R8",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "6",
+          "pinFunction" : "FB"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U1-SS{slash}TR)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C1",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "8",
+          "pinFunction" : "SS\/TR"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U3-FB)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R10",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R9",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "6",
+          "pinFunction" : "FB"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U3-SS{slash}TR)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C5",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U3",
+          "pin" : "8",
+          "pinFunction" : "SS\/TR"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "Net-(U4-VREG_VOUT)",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "C11",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C12",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C13",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "23",
+          "pinFunction" : "DVDD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "45",
+          "pinFunction" : "VREG_VOUT"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "50",
+          "pinFunction" : "DVDD"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U4-XIN)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C9",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "20",
+          "pinFunction" : "XIN"
+        },
+        {
+          "componentRef" : "Y1",
+          "pin" : "3",
+          "pinFunction" : "3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U4-XOUT)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C10",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "21",
+          "pinFunction" : "XOUT"
+        },
+        {
+          "componentRef" : "Y1",
+          "pin" : "1",
+          "pinFunction" : "1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-CS_N)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R49",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "9",
+          "pinFunction" : "CS_N"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-DIN)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R48",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "10",
+          "pinFunction" : "DIN"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-DOUT_DRDY_N)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R46",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "12",
+          "pinFunction" : "DOUT_DRDY_N"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-DRDY_N)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R45",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "13",
+          "pinFunction" : "DRDY_N"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-REFCOM)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C47",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "24",
+          "pinFunction" : "REFCOM"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-REFOUT)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C47",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "23",
+          "pinFunction" : "REFOUT"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U6-SCLK)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R47",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "11",
+          "pinFunction" : "SCLK"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U11-BP)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C48",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U11",
+          "pin" : "4",
+          "pinFunction" : "BP"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "Net-(U15-SER_OUT)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U15",
+          "pin" : "9",
+          "pinFunction" : "SER_OUT"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "2",
+          "pinFunction" : "SER_IN"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "QWIIC_SCL",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J2",
+          "pin" : "4",
+          "pinFunction" : "4"
+        },
+        {
+          "componentRef" : "R22",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "9",
+          "pinFunction" : "SCL"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "30",
+          "pinFunction" : "GPIO19"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "QWIIC_SDA",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J2",
+          "pin" : "3",
+          "pinFunction" : "3"
+        },
+        {
+          "componentRef" : "R23",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U10",
+          "pin" : "10",
+          "pinFunction" : "SDA"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "29",
+          "pinFunction" : "GPIO18"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "RCLK_3V3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q4",
+          "pin" : "1",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "R38",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "9",
+          "pinFunction" : "GPIO7"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "RCLK_5V",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q4",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        },
+        {
+          "componentRef" : "R39",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "10",
+          "pinFunction" : "RCK"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "10",
+          "pinFunction" : "RCK"
+        }
+      ],
+      "nominalVoltage" : 5
+    },
+    {
+      "domain" : "signal",
+      "name" : "REFN0",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C28",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C35",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R20",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "29",
+          "pinFunction" : "REFN0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "REFP0",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "C28",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "C29",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R16",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U6",
+          "pin" : "30",
+          "pinFunction" : "REFP0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "REF_IN",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "CN5",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "CN6",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "JP1",
+          "pin" : "2",
+          "pinFunction" : "B"
+        },
+        {
+          "componentRef" : "JP22",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP23",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "R16",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "R4",
+          "pin" : "1",
+          "pinFunction" : ""
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_BOOTSEL",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q7",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        },
+        {
+          "componentRef" : "R17",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "SW1",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "56",
+          "pinFunction" : "QSPI_SS"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "1",
+          "pinFunction" : "~{CS}"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_QSPI_SCK",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "52",
+          "pinFunction" : "QSPI_SCLK"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "6",
+          "pinFunction" : "SCK"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_QSPI_SD0",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "53",
+          "pinFunction" : "QSPI_SD0"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "5",
+          "pinFunction" : "SI\/IO0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_QSPI_SD1",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "55",
+          "pinFunction" : "QSPI_SD1"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "2",
+          "pinFunction" : "SO\/IO1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_QSPI_SD2",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "54",
+          "pinFunction" : "QSPI_SD2"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "3",
+          "pinFunction" : "~{WP}\/IO2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_QSPI_SD3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "51",
+          "pinFunction" : "QSPI_SD3"
+        },
+        {
+          "componentRef" : "U9",
+          "pin" : "7",
+          "pinFunction" : "~{HOLD}\/IO3"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_RESETn",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J13",
+          "pin" : "10",
+          "pinFunction" : "Pin_10"
+        },
+        {
+          "componentRef" : "Q7",
+          "pin" : "3",
+          "pinFunction" : "D2"
+        },
+        {
+          "componentRef" : "R18",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "SW2",
+          "pin" : "1",
+          "pinFunction" : "1"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "26",
+          "pinFunction" : "RUN"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_SERIAL_BOOT",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U4",
+          "pin" : "34",
+          "pinFunction" : "GPIO22"
+        },
+        {
+          "componentRef" : "U5",
+          "pin" : "31",
+          "pinFunction" : "GPIO38\/FSPIWP\/SUBSPIWP"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_SWCLK",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J13",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "24",
+          "pinFunction" : "SWCLK"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_SWD",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J13",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "25",
+          "pinFunction" : "SWD"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_USB_PRE_R_DN",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R12",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "46",
+          "pinFunction" : "USB_DM"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "RP2040_USB_PRE_R_DP",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "R11",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "47",
+          "pinFunction" : "USB_DP"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "RP2040_USB_VBUS",
+      "netClass" : "LV_PWR_DIST",
+      "nodes" : [
+        {
+          "componentRef" : "J1",
+          "pin" : "1",
+          "pinFunction" : "VBUS"
+        },
+        {
+          "componentRef" : "Q14",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "R13",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U8",
+          "pin" : "4",
+          "pinFunction" : "IN"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "SD_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "2",
+          "pinFunction" : "DAT3\/CD"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "3",
+          "pinFunction" : "GPIO1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "SD_DET",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "9",
+          "pinFunction" : "DET_B"
+        },
+        {
+          "componentRef" : "JP15",
+          "pin" : "2",
+          "pinFunction" : "B"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "SER_IN_3V3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q6",
+          "pin" : "1",
+          "pinFunction" : "S1"
+        },
+        {
+          "componentRef" : "R42",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "8",
+          "pinFunction" : "GPIO6"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "SER_IN_5V",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q6",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        },
+        {
+          "componentRef" : "R43",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "2",
+          "pinFunction" : "SER_IN"
+        }
+      ],
+      "nominalVoltage" : 5
+    },
+    {
+      "domain" : "signal",
+      "name" : "SET_FLSH_CS",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U2",
+          "pin" : "1",
+          "pinFunction" : "~{CS}"
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "16",
+          "pinFunction" : "GPIO13"
+        }
+      ]
+    },
+    {
+      "domain" : "power",
+      "name" : "SRCK_3V3",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q4",
+          "pin" : "4",
+          "pinFunction" : "S2"
+        },
+        {
+          "componentRef" : "R40",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U4",
+          "pin" : "11",
+          "pinFunction" : "GPIO8"
+        }
+      ],
+      "nominalVoltage" : 3.3
+    },
+    {
+      "domain" : "power",
+      "name" : "SRCK_5V",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q4",
+          "pin" : "3",
+          "pinFunction" : "D2"
+        },
+        {
+          "componentRef" : "R41",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U15",
+          "pin" : "15",
+          "pinFunction" : "SRCK"
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "15",
+          "pinFunction" : "SRCK"
+        }
+      ],
+      "nominalVoltage" : 5
+    },
+    {
+      "domain" : "power",
+      "name" : "VIN",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "C2",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "CN10",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN11",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN2",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN3",
+          "pin" : "1",
+          "pinFunction" : "Pin_1"
+        },
+        {
+          "componentRef" : "CN9",
+          "pin" : "1",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "J3",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "JP16",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP4",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP5",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "JP6",
+          "pin" : "1",
+          "pinFunction" : "A"
+        },
+        {
+          "componentRef" : "Q13",
+          "pin" : "3",
+          "pinFunction" : "D"
+        },
+        {
+          "componentRef" : "Q14",
+          "pin" : "3",
+          "pinFunction" : "D"
+        },
+        {
+          "componentRef" : "Q2",
+          "pin" : "2",
+          "pinFunction" : "S"
+        },
+        {
+          "componentRef" : "R2",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "1",
+          "pinFunction" : "EN"
+        },
+        {
+          "componentRef" : "U1",
+          "pin" : "2",
+          "pinFunction" : "VIN"
+        },
+        {
+          "componentRef" : "U7",
+          "pin" : "1",
+          "pinFunction" : "VS"
+        },
+        {
+          "componentRef" : "U7",
+          "pin" : "6",
+          "pinFunction" : "OUT"
+        },
+        {
+          "componentRef" : "U8",
+          "pin" : "1",
+          "pinFunction" : "VS"
+        },
+        {
+          "componentRef" : "U8",
+          "pin" : "6",
+          "pinFunction" : "OUT"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_1",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "CN8",
+          "pin" : "2",
+          "pinFunction" : "Pin_2"
+        },
+        {
+          "componentRef" : "Q5",
+          "pin" : "4",
+          "pinFunction" : "D2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_1_GATE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q5",
+          "pin" : "3",
+          "pinFunction" : "G2"
+        },
+        {
+          "componentRef" : "R28",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "12",
+          "pinFunction" : "DRAIN5"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_2",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "CN8",
+          "pin" : "3",
+          "pinFunction" : "Pin_3"
+        },
+        {
+          "componentRef" : "Q5",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_2_GATE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q5",
+          "pin" : "1",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "R29",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "11",
+          "pinFunction" : "DRAIN4"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_3",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "CN8",
+          "pin" : "4",
+          "pinFunction" : "Pin_4"
+        },
+        {
+          "componentRef" : "Q3",
+          "pin" : "4",
+          "pinFunction" : "D2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_3_GATE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q3",
+          "pin" : "3",
+          "pinFunction" : "G2"
+        },
+        {
+          "componentRef" : "R30",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "4",
+          "pinFunction" : "DRAIN1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_4",
+      "netClass" : "12V_Thin",
+      "nodes" : [
+        {
+          "componentRef" : "CN8",
+          "pin" : "5",
+          "pinFunction" : "Pin_5"
+        },
+        {
+          "componentRef" : "Q3",
+          "pin" : "6",
+          "pinFunction" : "D1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "VOUT_4_GATE",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "Q3",
+          "pin" : "1",
+          "pinFunction" : "G1"
+        },
+        {
+          "componentRef" : "R19",
+          "pin" : "2",
+          "pinFunction" : ""
+        },
+        {
+          "componentRef" : "U16",
+          "pin" : "3",
+          "pinFunction" : "DRAIN0"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J1-ID-Pad4)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J1",
+          "pin" : "4",
+          "pinFunction" : "ID"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J5-DAT1-Pad8)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "8",
+          "pinFunction" : "DAT1"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J5-DAT2-Pad1)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J5",
+          "pin" : "1",
+          "pinFunction" : "DAT2"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J13-Pin_6-Pad6)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J13",
+          "pin" : "6",
+          "pinFunction" : "Pin_6"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J13-Pin_7-Pad7)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J13",
+          "pin" : "7",
+          "pinFunction" : "Pin_7"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J13-Pin_8-Pad8)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J13",
+          "pin" : "8",
+          "pinFunction" : "Pin_8"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J15-Pin_7-Pad7)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J15",
+          "pin" : "7",
+          "pinFunction" : "Pin_7"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(J16-ID-Pad4)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "J16",
+          "pin" : "4",
+          "pinFunction" : "ID"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U1-PG-Pad7)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U1",
+          "pin" : "7",
+          "pinFunction" : "PG"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U3-PG-Pad7)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U3",
+          "pin" : "7",
+          "pinFunction" : "PG"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U5-SPIDQS{slash}GPIO37{slash}FSPIQ{slash}SUBSPIQ-Pad30)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U5",
+          "pin" : "30",
+          "pinFunction" : "SPIDQS\/GPIO37\/FSPIQ\/SUBSPIQ"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U5-SPIIO6{slash}GPIO35{slash}FSPID{slash}SUBSPID-Pad28)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U5",
+          "pin" : "28",
+          "pinFunction" : "SPIIO6\/GPIO35\/FSPID\/SUBSPID"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U5-SPIIO7{slash}GPIO36{slash}FSPICLK{slash}SUBSPICLK-Pad29)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U5",
+          "pin" : "29",
+          "pinFunction" : "SPIIO7\/GPIO36\/FSPICLK\/SUBSPICLK"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U6-CLK-Pad17)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U6",
+          "pin" : "17",
+          "pinFunction" : "CLK"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U6-NC-Pad25)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U6",
+          "pin" : "25",
+          "pinFunction" : "NC"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U6-PAD-Pad33)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U6",
+          "pin" : "33",
+          "pinFunction" : "PAD"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U6-START_SYNC-Pad8)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U6",
+          "pin" : "8",
+          "pinFunction" : "START_SYNC"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U7-OFF-Pad3)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U7",
+          "pin" : "3",
+          "pinFunction" : "OFF"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U8-OFF-Pad3)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U8",
+          "pin" : "3",
+          "pinFunction" : "OFF"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U15-DRAIN4-Pad11)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U15",
+          "pin" : "11",
+          "pinFunction" : "DRAIN4"
+        }
+      ]
+    },
+    {
+      "domain" : "signal",
+      "name" : "unconnected-(U16-SER_OUT-Pad9)",
+      "netClass" : "Default",
+      "nodes" : [
+        {
+          "componentRef" : "U16",
+          "pin" : "9",
+          "pinFunction" : "SER_OUT"
+        }
+      ]
+    }
+  ],
+  "source" : {
+    "path" : "\/Users\/johnsomerville\/Hardware Projects\/all-purpose-espresso-controller\/open-control-board.net",
+    "type" : "kicad-netlist"
+  }
+}

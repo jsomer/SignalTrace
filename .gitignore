@@ -3,5 +3,6 @@
 *.xcuserstate
 DerivedData/
 build/
+app/build/
 .env
 .env.local

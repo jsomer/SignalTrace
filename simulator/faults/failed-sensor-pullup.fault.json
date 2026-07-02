@@ -1,0 +1,24 @@
+{
+  "id": "failed-sensor-pullup",
+  "name": "Failed sensor pull-up",
+  "circuitRef": "open-control-board",
+  "modifications": [
+    {
+      "componentRef": "R22",
+      "fault": "open",
+      "effect": { "signalNet": "QWIIC_SCL", "expectedVoltage": 0.0 }
+    }
+  ],
+  "observableEffects": [
+    {
+      "measurementPoint": "TP_QWIIC_SCL",
+      "net": "QWIIC_SCL",
+      "probeLocation": "QWIIC_SCL",
+      "expected": { "type": "dcVoltage", "value": 0.0, "units": "V" }
+    }
+  ],
+  "diagnosticHints": [
+    "SCL should idle high via R22 pull-up to +3V3",
+    "Measure QWIIC_SCL at J2 pin 4 — expect floating low if pull-up is open"
+  ]
+}

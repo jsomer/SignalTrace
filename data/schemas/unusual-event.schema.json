@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://signaltrace.dev/schemas/unusual-event.json",
+  "title": "UnusualEvent",
+  "type": "object",
+  "required": ["id", "failureCaseRef", "timestamp", "probeLocation", "measurementType", "value"],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "failureCaseRef": { "type": "string", "format": "uuid" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "probeLocation": { "type": "string" },
+    "measurementType": {
+      "type": "string",
+      "enum": ["dcVoltage", "acVoltage", "resistance", "continuity", "frequency", "logic", "waveform", "curveTrace", "heat"]
+    },
+    "value": { "type": "string" },
+    "units": { "type": "string" },
+    "waveformRef": { "type": "string" },
+    "curveTraceRef": { "type": "string" },
+    "boardImageAnchorX": { "type": "number", "minimum": 0, "maximum": 1 },
+    "boardImageAnchorY": { "type": "number", "minimum": 0, "maximum": 1 },
+    "technicianNote": { "type": "string" },
+    "aiInterpretation": { "type": "string" },
+    "suggestedNextStep": { "type": "string" },
+    "linkedMeasurementRef": { "type": "string", "format": "uuid" },
+    "createdAt": { "type": "string", "format": "date-time" }
+  }
+}
